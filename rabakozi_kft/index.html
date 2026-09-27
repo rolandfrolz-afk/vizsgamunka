@@ -3,10 +3,105 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <link rel="stylesheet" href="style-nav.css" type="text/css">
     <title>Rábaközi Gumiszervíz</title>
     
 </head>
 <body>
     
+    <nav>       <!--Hamburger menü --> 
+        <ul>
+            <div id="nav-logo">
+
+                <a href="#"><img src="./bestDrive-logo.svg" alt=""></a>
+                <p >Rábaközi Gumiszervíz</p>
+            </div>
+            
+            <div id="nav-links">
+
+                <li><a href="#home">Főoldal</a></li><!-- A logo legyen amire rákattintva a főoldalra jutunk -->
+                <li><a href="#services">Szolgáltatások</a></li>
+                <li><a href="#contact">Kapcsolat</a></li>
+                <li><a href="#booking">Időpont foglalás</a></li>
+                <li><a href="#brands">Gumiabroncsok</a></li>
+
+            </div>
+        </ul>
+    </nav>
+    
+    <h1 id="home">Rábaközi Gumiszervíz</h1>
+    <h2>Üdvözöljük a weboldalon!</h2>
+    
+    <h3>Rólunk</h3>
+    <p>A Rábaközi Gumiszervíz egy családi vállalkozás, amely több mint 20 éve működik Székesfehérváron. <br>
+    Célunk, hogy ügyfeleinknek a legjobb minőségű gumiabroncsokat és keréktárcsákat kínáljuk, valamint gyors és megbízható szolgáltatásokat nyújtsunk.</p>
+    
+
+    <h3 id="services">Szolgáltatásaink</h3>
+    <ul>
+        <li>Gumiabroncsok és keréktárcsák értékesítése</li>
+        <li>Gumiabroncsok cseréje és javítása</li>
+        <li>Kerék kiegyensúlyozás</li>
+        <li>Gumiabroncsok tárolása</li>
+    </ul>
+
+    <h3 id="contact">Kapcsolat</h3>
+    <p>Elérhetőségeink:</p>
+    <ul>
+        <li>Cím: 8000 Székesfehérvár, Budai út 326.</li>
+        <li>Telefon: +36 22 502 722</li>
+        <li>Email: <a href="mailto:rabakozi-akos@t-online.hu">rabakozi-akos@t-online.hu</a></li>
+        <li>Nyitvatartás: </li>
+        <p>Hétfő-Péntek: 8:00-17:00</p>
+        <p>Szombat: 8:00-12:00</p>
+        <p>Vasárnap: Zárva</p>
+        <li>Facebook: <a href="https://www.facebook.com/rabakozigumiszerviz" target="_blank">Rábaközi Gumiszervíz Facebook</a></li>
+    </ul>
+
+    <h3 id="booking">Időpont foglalás</h3>
+    <p>Az alábbi űrlap segítségével tud időpontot foglalni a szolgáltatásainkra.</p>
+    
+    
+    <form action="submit_booking.php" method="post">
+
+        <label for="name">Név:</label>
+        <input type="text" id="name" name="name" required><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br>
+
+        <label for="phone">Telefonszám:</label>
+        <input type="tel" id="phone" name="phone" required><br>
+
+        <label for="service">Szolgáltatás:</label>
+        <select id="service" name="service" required>
+            <option value="" disabled selected>Válasszon szolgáltatást</option>
+            <option value="tire_change">Gumiabroncs csere</option>
+            <option value="tire_repair">Gumiabroncs javítás</option>
+            <option value="wheel_balancing">Kerék kiegyensúlyozás</option>
+            <option value="tire_storage">Gumiabroncs tárolás</option>
+        </select><br>
+
+        <label for="date">Dátum:</label>
+        <input type="date" id="date" name="date" required><br>
+
+        <label for="time">Időpont:</label>
+        <input type="time" id="time" name="time" required><br>
+
+        <input type="submit" value="Foglalás">
+    </form>
+
+    <h3 id="brands">Gumiabroncsok</h3>
+    <p>Gumiabroncs keresés</p>
+    
+    <button id="search-button"><a href="tyre_search.html">Keresés</a></button>
+   
+
+    
+    
+    
+
+
 </body>
 </html>
