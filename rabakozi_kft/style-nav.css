@@ -52,3 +52,44 @@ nav a:hover{color: #F5B700;}
 
 nav li{transition: all; transition-duration: .3s; transition-delay: .1s;}
 nav li:hover{transform: scale(1.08);}
+
+
+/* Responsive Design */
+
+.lines {
+	display: inline-block;
+	cursor: pointer;
+    margin-left: 2rem;
+	
+}
+.lines span {
+	display: block;
+	height: 5px;
+	width: 30px;
+	margin-bottom: 5px;
+	position: relative;
+	background: #fff;
+	border-radius: 10px;
+	z-index: 1;
+	transition: transform 0.5s ease-out, opacity 0.2s ease-out;
+}
+.lines span:last-child {
+	margin-bottom: 0;
+}
+
+/*active = click*/
+.lines.active span:nth-child(1) {
+	transform: translateY(10px) rotate(45deg);
+}
+.lines.active span:nth-child(2) {
+	opacity: 0; /*tűnjön el ha X-é alakul, mert ez a középső*/
+}
+.lines.active span:nth-child(3) {
+	transform: translateY(-10px) rotate(-45deg);
+}
+
+@media(max-width:1600px)
+{
+    .hide-nav-elements{display: none;}
+
+}
