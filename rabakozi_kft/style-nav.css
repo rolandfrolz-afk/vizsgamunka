@@ -54,7 +54,7 @@ nav a:hover {color: #F5B700;}
 
 nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 
-nav li:hover {transform: scale(1.08);}
+#nav-links li:hover {transform: scale(1.08);}
 
 
 /* Responsive Design */
@@ -67,15 +67,25 @@ nav li:hover {transform: scale(1.08);}
     height: 100vh; width: 500px;
     
     list-style: none;
-    background-color: rgb(20, 20, 20);
+    background-color: rgb(70, 70, 70);
     
     
 }
-#hamburger-menu li{margin-bottom: 3rem; margin-right: auto; margin-left: 2rem;}
+#hamburger-menu li{
+    width: 100%;
+    margin-right: auto; 
+    border-top: 1px solid white; padding: 1.5rem;
+    border-bottom: 1px solid white; 
+    transition: all; transition-delay: 1.s; transition-duration: .3s;
+}
+#hamburger-menu li:hover{
+    background-color: gray;
+}
+
 #hamburger-menu a{font-size: 36px;}
 
 #hamburger-nav-logo {
-    display: none; flex-direction: column; 
+    display: none; flex-direction: column; text-align: center;
     align-items: center; 
     gap: .5rem;
     margin: 0; margin-top: 1rem; margin-bottom: 3rem;
@@ -93,19 +103,19 @@ nav li:hover {transform: scale(1.08);}
     margin: 0; 
     line-height: 30px;
     vertical-align: top;
-}
+}   
 
 .last-li{margin-bottom: 50vh !important;}
-.first-li{} /*used in media queries*/
+.first-li{margin-top: 7.5rem;} /*used in media queries*/
 
-.hamburgerButton {
+#hamburgerButton {
 	display: none; z-index: 1000;
 	cursor: pointer;
     margin-left: 2rem;
     position: absolute; top: 50%; transform: translateY(-50%) ;right: 30px;
 	
 }
-.hamburgerButton span {
+#hamburgerButton span {
 	display: block; z-index: 1000; position: relative;
 	height: 5px; width: 30px;
 	
@@ -114,26 +124,39 @@ nav li:hover {transform: scale(1.08);}
 	
 	transition: all; transition-delay: 1.s; transition-duration: .3s;
 }
-.hamburgerButton span:last-child {margin-bottom: 0;}
+#hamburgerButton span:last-child {margin-bottom: 0;}
 
 /*active = click*/
-.hamburgerButton.active span:nth-child(1) {transform: translateY(10px) rotate(45deg);}
-.hamburgerButton.active span:nth-child(2) {opacity: 0; } /*tűnjön el ha X-é alakul, mert ez a középső*/
-.hamburgerButton.active span:nth-child(3) {transform: translateY(-10px) rotate(-45deg);}
+#hamburgerButton.active span:nth-child(1) {transform: translateY(10px) rotate(45deg);}
+#hamburgerButton.active span:nth-child(2) {opacity: 0; } /*tűnjön el ha X-é alakul, mert ez a középső*/
+#hamburgerButton.active span:nth-child(3) {transform: translateY(-10px) rotate(-45deg);}
 
 @media(max-width:1600px)
 {
     .hide-nav-elements{display: none;}
-    .hamburgerButton{display: inline-block;}
+    #hamburgerButton{display: inline-block;}
 
+}
+@media(max-width:780px){
+    #nav-logo p{width: 10px;}
 }
 
 @media(max-width:600px)
 {
-    #hamburger-menu{width: 100vw; align-items: center; opacity: 99%;}
+    #hamburger-menu{width: 100vw; align-items: center; opacity: 99%; overflow-y: scroll;}
     #hamburger-menu li{margin-left: 0; margin-right: 0;}
     .first-li{margin-top: 1rem;} 
     .last-li{margin-bottom: 10vh !important;}
-    #hamburger-nav-logo{display: flex;}   
+
+    #hamburger-nav-logo{display: flex;}       
+
+    #nav-logo img{width: 100px;}       
+    #nav-logo p{font-size: 20px; line-height: 20px;}       
+    #nav-logo {margin-left: .5rem; gap: .5rem;}       
+
+}
+@media(max-width:390px){
+    #nav-logo img{width: 80px;}
+    #nav-logo p{font-size: 16px; line-height: 16px;} 
     
 }

@@ -1,4 +1,4 @@
-const hamburgerButton = document.querySelector('.hamburgerButton');
+const hamburgerButton = document.getElementById('hamburgerButton');
 const hamburgerMenu = document.getElementById("hamburger-menu")
 
 let isOpen = false
