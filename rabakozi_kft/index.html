@@ -11,28 +11,45 @@
 <body>
     
     <nav>       <!--Hamburger menü --> 
-        <ul>
-            <div id="nav-logo">
+        
+        
+
+        <section id="nav-logo">
+
+            <a href="#"><img src="./bestDrive-logo.svg" alt=""></a>
+            <p>Rábaközi Gumiszervíz</p>
+        </section>
+        
+        <ul id="nav-links">
+
+            <li class="hide-nav-elements"><a href="#home">Főoldal</a></li><!-- A logo legyen amire rákattintva a főoldalra jutunk -->
+            <li class="hide-nav-elements"><a href="#services">Szolgáltatások</a></li>
+            <li class="hide-nav-elements"><a href="#booking">Időpont foglalás</a></li>
+            <li class="hide-nav-elements"><a href="#brands">Gumiabroncsok</a></li>
+            <li class="hide-nav-elements"><a href="#contact">Kapcsolat</a></li>
+            
+        </ul>
+        
+        
+        <ul id="hamburger-menu">
+            <section id="hamburger-nav-logo">
 
                 <a href="#"><img src="./bestDrive-logo.svg" alt=""></a>
                 <p>Rábaközi Gumiszervíz</p>
-            </div>
-            
-            <div id="nav-links">
-
-                <li class="hide-nav-elements"><a href="#home">Főoldal</a></li><!-- A logo legyen amire rákattintva a főoldalra jutunk -->
-                <li class="hide-nav-elements"><a href="#services">Szolgáltatások</a></li>
-                <li class="hide-nav-elements"><a href="#contact">Kapcsolat</a></li>
-                <li class="hide-nav-elements"><a href="#booking">Időpont foglalás</a></li>
-                <li class="hide-nav-elements"><a href="#brands">Gumiabroncsok</a></li>
-
-                <div class="lines">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </div>
+            </section>
+            <li class="hamburger-nav-elements first-li"><a href="#home">Főoldal</a></li><!-- A logo legyen amire rákattintva a főoldalra jutunk -->
+            <li class="hamburger-nav-elements"><a href="#services">Szolgáltatások</a></li>
+            <li class="hamburger-nav-elements"><a href="#booking">Időpont foglalás</a></li>
+            <li class="hamburger-nav-elements"><a href="#brands">Gumiabroncsok</a></li>
+            <li class="hamburger-nav-elements last-li"><a href="#contact">Kapcsolat</a></li>
         </ul>
+
+        <div class="hamburgerButton">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        
     </nav>
     
     <h1 id="home">Rábaközi Gumiszervíz</h1>
@@ -107,6 +124,6 @@
     
     
 
-<script src="./main.js"></script>
+<script src="./nav.js"></script>
 </body>
 </html>
