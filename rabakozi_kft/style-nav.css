@@ -5,7 +5,7 @@ nav
     padding: 1rem;
     margin-bottom: 10rem;
 
-    position: sticky; top: 0; z-index: 1000; overflow: hidden;
+    position: sticky; top: 0; z-index: 1000; overflow: visible;
 
     display: flex; align-items: center; justify-content: flex-end;
 }
@@ -60,21 +60,28 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 /* Responsive Design */
 
 #hamburger-menu{
-    display: none; flex-direction: column; align-items: center; justify-content: flex-start;
+    display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
 
     position: fixed; top: 0; right: 0; z-index: 999;
     padding-inline-start: 0; margin: 0;
     height: 100vh; width: 500px;
+
+    transform: translateX(100%); visibility: hidden; pointer-events: none; /*KIVAN TOLVA A SAJÁT MÉRETÉVEL JOBBRA*/
+    transition: transform .3s ease , visibility 0s linear .3s; /*visibility a váltás előtt vár .3 secet*/
     
     list-style: none;
     background-color: rgb(70, 70, 70);
     
     
 }
+#hamburger-menu.is-open {
+    transform: translateX(0); visibility: visible; pointer-events: auto; /*behúzza a képernyőre*/
+    transition-delay: 0s;
+}
 #hamburger-menu li{
     width: 100%;
     margin-right: auto; 
-    border-top: 1px solid white; padding: 1.5rem;
+    padding: 1.5rem;
     border-bottom: 1px solid white; 
     transition: all; transition-delay: 1.s; transition-duration: .3s;
 }
@@ -82,7 +89,7 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
     background-color: gray;
 }
 
-#hamburger-menu a{font-size: 36px;}
+#hamburger-menu a{font-size: 24px;}
 
 #hamburger-nav-logo {
     display: none; flex-direction: column; text-align: center;
@@ -113,6 +120,7 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 	cursor: pointer;
     margin-left: 2rem;
     position: absolute; top: 50%; transform: translateY(-50%) ;right: 30px;
+    padding: 0; border: 0; background: transparent;
 	
 }
 #hamburgerButton span {
@@ -143,7 +151,7 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 
 @media(max-width:600px)
 {
-    #hamburger-menu{width: 100vw; align-items: center; opacity: 99%; overflow-y: scroll;}
+    #hamburger-menu{width: 100vw; align-items: center; opacity: 99%;}
     #hamburger-menu li{margin-left: 0; margin-right: 0;}
     .first-li{margin-top: 1rem;} 
     .last-li{margin-bottom: 10vh !important;}
