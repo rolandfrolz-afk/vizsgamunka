@@ -1,6 +1,6 @@
 nav 
 {
-    background-color: rgba(32, 32, 32, 0.973);
+    background-color: var(--navBg);
     max-height: 200px;
     padding: 1rem;
     margin-bottom: 10rem;
@@ -50,7 +50,7 @@ nav a {
     transition: all; transition-delay: 1.s; transition-duration: .3s;
 }
 
-nav a:hover {color: #F5B700;}
+nav a:hover {color: var(--yellowTxt);}
 
 nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 
@@ -70,7 +70,7 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
     transition: transform .3s ease , visibility 0s linear .3s; /*visibility a váltás előtt vár .3 secet*/
     
     list-style: none;
-    background-color: rgb(70, 70, 70);
+    background-color: var(--hamburgerBg);
     
     
 }
@@ -155,6 +155,16 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
     #hamburger-menu li{margin-left: 0; margin-right: 0;}
     .first-li{margin-top: 1rem;} 
     .last-li{margin-bottom: 10vh !important;}
+    /*Fentről csússzon lefele*/
+    #hamburger-menu{
+        transform: translateY(-100%); visibility: hidden; pointer-events: none; /*KIVAN TOLVA A SAJÁT MÉRETÉVEL JOBBRA*/
+        transition: transform .3s ease , visibility 0s linear .3s; /*visibility a váltás előtt vár .3 secet*/
+    }
+    #hamburger-menu.is-open {
+        transform: translateY(0); visibility: visible; pointer-events: auto; /*behúzza a képernyőre*/
+        transition-delay: 0s;
+    }
+
 
     #hamburger-nav-logo{display: flex;}       
 

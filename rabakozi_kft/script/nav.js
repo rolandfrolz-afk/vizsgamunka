@@ -1,5 +1,7 @@
 const hamburgerButton = document.getElementById('hamburgerButton');
 const hamburgerMenu = document.getElementById('hamburger-menu');
+const hamburgerMenuLinks = document.getElementById("hamburger-menu").getElementsByTagName("a")
+
 
 hamburgerButton.addEventListener('click', () => {
   const isOpen = hamburgerMenu.classList.toggle('is-open'); // ha rajta van már leszedi, ha nincs rajta akkor rárakja
@@ -7,4 +9,9 @@ hamburgerButton.addEventListener('click', () => {
   
 });
 
-
+for (const element of hamburgerMenuLinks) {
+  element.onclick = () => {
+    const isOpen = hamburgerMenu.classList.toggle('is-open');
+    hamburgerButton.classList.toggle('active', isOpen);
+  }
+}
