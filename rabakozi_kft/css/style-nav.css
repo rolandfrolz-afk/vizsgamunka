@@ -13,8 +13,8 @@ nav
 
 
 #nav-logo {
-    display: flex; align-items: center; gap: 1.5rem; 
-    
+     
+    padding-top: .5rem;
     margin: 0; margin-right: auto; margin-left: 2rem;
     height: 100%; 
     
@@ -27,13 +27,7 @@ nav
 }
 #nav-logo img:hover {transform: scale(1.07);}
 
-#nav-logo p {
-    font-size: 30px; line-height: 30px; /*nem kell azonos értékűnek lennie a kettőnek, a line-height csak tippelve van*/
-    font-family: "Manrope", sans-serif; font-weight: 900;
-    margin: 0; 
-    vertical-align: top;
-    
-}
+
 
 #nav-links {
     display: flex; align-items: center; gap: 1.5rem;
@@ -105,12 +99,7 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 }
 #hamburger-nav-logo img:hover {transform: scale(1.07);}
 
-#hamburger-nav-logo p {
-    font-size: 30px; font-family: "Manrope", sans-serif; font-weight: 900;
-    margin: 0; 
-    line-height: 30px;
-    vertical-align: top;
-}   
+ 
 
 .last-li{margin-bottom: 50vh !important;}
 .first-li{margin-top: 7.5rem;} /*used in media queries*/
@@ -145,9 +134,7 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
     #hamburgerButton{display: inline-block;}
 
 }
-@media(max-width:780px){
-    #nav-logo p{width: 10px;}
-}
+
 
 @media(max-width:600px)
 {
@@ -169,12 +156,8 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
     #hamburger-nav-logo{display: flex;}       
 
     #nav-logo img{width: 100px;}       
-    #nav-logo p{font-size: 20px; line-height: 20px;}       
+          
     #nav-logo {margin-left: .5rem; gap: .5rem;}       
 
 }
-@media(max-width:390px){
-    #nav-logo img{width: 80px;}
-    #nav-logo p{font-size: 16px; line-height: 16px;} 
-    
-}
+@media(max-width:390px){#nav-logo img{width: 80px;}}
