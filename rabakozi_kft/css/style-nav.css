@@ -3,7 +3,6 @@ nav
     background-color: var(--navBg);
     max-height: 200px;
     padding: 1rem;
-    margin-bottom: 10rem;
 
     position: sticky; top: 0; z-index: 1000; overflow: visible;
 
@@ -172,3 +171,15 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
          
 
 
+/*SZALAGMINTA*/
+
+.pattern{
+    height: 8px;
+    /*1db 0-7px 7-14px egységet ismétel végig*/
+    background: repeating-linear-gradient(
+        135deg,
+        #F2B418 0 7px,   /* 7 px arany */ 
+        #161616 7px 14px /* 7 px sötét */
+    );
+    margin-bottom: 10rem;
+}

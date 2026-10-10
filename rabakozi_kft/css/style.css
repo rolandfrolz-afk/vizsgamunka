@@ -8,7 +8,9 @@
     --navBg: rgba(32, 32, 32, 0.973);
     --hamburgerBg: rgb(49, 49, 49);
     --footerBg: #252525;
+    --aboutInfoCard: rgb(49, 49, 49);
 
+    --grayTxt: rgb(180, 180, 180);
     --yellowTxt: #F5B700;
 }
 
@@ -31,4 +33,10 @@ a{
 main{width: 90%; margin: auto;}
 
 h1{text-align: center; font-size: 50px; font-weight: 900; margin-bottom: 10rem;}
-h2{font-size: 40px; text-align: center; margin-bottom: 5rem;}
+
+.yellow-divider{
+    display: block; 
+    margin-left: 3rem;
+    height: 5px; width: 50px; 
+    background-color: var(--yellowTxt); border-radius: 10px;
+}

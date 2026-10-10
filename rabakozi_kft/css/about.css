@@ -1,3 +1,49 @@
-#about{width: 80%; margin: auto;}
+#about{
+    width: 100%; margin: auto; margin-bottom: 10rem; 
+    padding: 1rem;
+}
+#about h2{
+    font-size: 40px; text-align: left; margin-bottom: .5rem;
+    font-weight: 800;
+}
+#about p{color: var(--grayTxt);}
+
+#about-wrapper{
+    display: flex;
+    justify-content: center;
+}
+.about-text{} 
+
+.about-text h3{
+    font-size: 28px; text-align: left; margin: 2rem 0 .5rem 0;
+    font-weight: 700;
+}
+.about-text span:not(.yellow-divider){color: var(--yellowTxt);}
 
 
+.about-info{
+    padding: 1rem; width: 500px;
+
+    display: flex; 
+    flex-wrap: wrap;justify-content: center;
+    gap: 2rem;
+}
+.about-info > div{
+    background-color: var(--aboutInfoCard);
+    width: 210px;
+    padding: 1rem;
+    border-radius: 10px;
+
+    outline: 1px solid rgb(78, 78, 78);
+}
+.about-info > div h3{
+    color: var(--yellowTxt);
+    font-size: 36px; 
+    margin: .5rem 0 0 .5rem;
+}
+.about-info > div p{
+    color: var(--grayTxt);
+    font-size: 20px; 
+    margin: .5rem 0 .5rem .5rem;
+    text-align: left;
+}
