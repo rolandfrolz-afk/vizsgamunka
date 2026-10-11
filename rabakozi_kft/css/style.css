@@ -34,6 +34,7 @@ a{
 }
 
 main{width: 90%; margin: auto;}
+@media(max-width: 1080px){main{margin-right: 0; margin-left: 0; width: 100%;}}
 
 h1{text-align: center; font-size: 50px; font-weight: 900; margin-bottom: 10rem;}
 
