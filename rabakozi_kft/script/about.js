@@ -18,7 +18,7 @@ function searchPlaceId(text, callback){
         }
     }
 
-    xhrObj.send(JSON.stringify({textQuery: text}))
+    xhrObj.send(JSON.stringify({textQuery: text})) // objektumot vár vissza a google api, pontosan ezzel a kulccsal
 }
 
 function getData(placeId, callback){
@@ -52,7 +52,7 @@ searchPlaceId("Rábaközi Kft.", function(err, places){
     getData(places.places[0].id, function(err, place){
         if(err) return console.err(err)
         console.log(place)
-        ratingElement.innerText = `${place.rating}⭐`
+        ratingElement.innerText = `${place.rating} / 5⭐`
         
     })    
 
