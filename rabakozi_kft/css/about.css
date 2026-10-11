@@ -3,14 +3,17 @@
     padding: 1rem;
 }
 #about h2{
-    font-size: 40px; text-align: left; margin-bottom: .5rem;
+    font-size: 44px; text-align: left; margin-bottom: .5rem;
     font-weight: 800;
 }
 #about p{color: var(--grayTxt);}
 
+
+
 #about-wrapper{
     display: flex;
-    justify-content: center;
+    justify-content: center; align-items: center;
+    gap: 3rem;
 }
 .about-text{} 
 
@@ -35,7 +38,10 @@
     border-radius: 10px;
 
     outline: 1px solid rgb(78, 78, 78);
+    transition: all; transition-duration: .3s; transition-delay: .1s;
 }
+.about-info > div:hover{transform: scale(1.02); cursor:default;}
+
 .about-info > div h3{
     color: var(--yellowTxt);
     font-size: 36px; 
@@ -46,4 +52,24 @@
     font-size: 20px; 
     margin: .5rem 0 .5rem .5rem;
     text-align: left;
+}
+
+#about-btn{
+    display: flex; gap: 1rem;
+    width: fit-content;
+    margin-top: 2rem;
+}
+
+#about-btn a{
+    border: 1px solid gray; border-radius: 8px;
+    padding: 1rem; 
+    color: white; background-color: var(--aboutButtonBg);
+    font-size: 18px;
+
+    transition: all; transition-duration: .3s; transition-delay: .1s;
+}
+#about-btn a:hover{
+    transform: scale(1.05);
+    background-color: var(--aboutButtonHoverBg);
+    cursor: pointer;
 }

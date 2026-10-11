@@ -10,6 +10,9 @@
     --footerBg: #252525;
     --aboutInfoCard: rgb(49, 49, 49);
 
+    --aboutButtonBg: rgb(53, 53, 53);
+    --aboutButtonHoverBg: rgb(85, 85, 85);
+
     --grayTxt: rgb(180, 180, 180);
     --yellowTxt: #F5B700;
 }

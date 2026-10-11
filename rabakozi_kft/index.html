@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./css/style-nav.css" type="text/css">
     <link rel="stylesheet" href="./css/style.css" type="text/css">
+    <link rel="stylesheet" href="./css/style-nav.css" type="text/css">
     <link rel="stylesheet" href="./css/about.css" type="text/css">
     <link rel="stylesheet" href="./css/footer.css" type="text/css">
     <title>Rábaközi Gumiszerviz</title>
@@ -60,15 +60,19 @@
                     <span class="yellow-divider"></span>
                     <h3>Biztonságosan úton –<br><span>gyorsan és megbízhatóan</span></h3>
                     <p>Családi vállalkozásként több mint 20 éve kínálunk<br>minőségi gumiabroncsokat és gyors szervizt.</p>
+                    <div id="about-btn">
+                        <a href="#booking">📆Időpontfoglalás</a>
+                        <a href="tel:+3622502722">📞+36 22 502 722</a>
+                    </div>
                 </article>
-
+                
                 <article class="about-info">
                     <div>
                         <h3>20+</h3>
                         <p>év tapasztalat</p>
                     </div>
                     <div>
-                        <h3>4,9 ⭐</h3>
+                        <h3 id="about-google-rating"></h3>
                         <p>Google értékelés</p>
                     </div>
                     <div>
@@ -83,6 +87,7 @@
                 </article>
 
             </div>
+            
             
         </section>
         
@@ -128,7 +133,7 @@
         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2711.047127148534!2d18.461515876775042!3d47.196090116234394!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4769f81e333c2ecd%3A0xa54d6adbbb97be2f!2zUsOhYmFrw7Z6aSBLZnQu!5e0!3m2!1shu!2shu!4v1791189176371!5m2!1shu!2shu"style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
     </footer>
-    
+    <div class="pattern"></div> <!-- CSS a nav css-ben -->
 
     
 
@@ -147,5 +152,6 @@
     
 
 <script src="./script/nav.js"></script>
+<script src="./script/about.js"></script>
 </body>
 </html>
