@@ -33,9 +33,10 @@
 }
 .about-info > div{
     background-color: var(--aboutInfoCard);
-    width: 210px;
-    padding: 1rem;
+    width: 210px; height: 120px;
+    
     border-radius: 10px;
+    position: relative;
 
     outline: 1px solid rgb(78, 78, 78);
     transition: all; transition-duration: .3s; transition-delay: .1s;
@@ -46,13 +47,18 @@
     color: var(--yellowTxt);
     font-size: 36px; 
     margin: .5rem 0 0 .5rem;
+
+    position: absolute; top: 5px; left: 5px;
 }
 .about-info > div p{
     color: var(--grayTxt);
     font-size: 20px; 
     margin: .5rem 0 .5rem .5rem;
-    text-align: left;
+    text-align: left; 
+    
+    position: absolute; bottom: 25px; left: 5px;
 }
+.about-info > div p #about-google-rating-count{color: white;}
 
 #about-btn{
     display: flex; gap: 1rem;
@@ -72,4 +78,54 @@
     transform: scale(1.05);
     background-color: var(--aboutButtonHoverBg);
     cursor: pointer;
+}
+
+
+/*MEDIA QUERIES*/
+
+@media(min-width: 911px) and (max-width: 1080px){
+    #about-wrapper{flex-flow: column;}
+    .about-text h2, h3, p{text-align: center !important;}
+    .about-text .yellow-divider{margin: auto;}
+
+    .about-info{width: 100%; gap: 1rem;}
+    .about-info > div{width: 22%; height: 100px;}
+    .about-info > div h3{font-size: 32px;}
+    .about-info > div p{font-size: 18px; bottom: 20px;}
+   
+}
+@media(min-width: 511px) and (max-width: 910px){
+    #about-wrapper{flex-flow: column;}
+    .about-text h2, h3, p{text-align: center !important;}
+    .about-text .yellow-divider{margin: auto;}
+    
+}
+@media(min-width: 391px) and (max-width: 510px){
+    #about-wrapper{flex-flow: column;}
+    .about-text h2, h3, p{text-align: center !important;}
+    .about-text .yellow-divider{margin: auto;}
+
+    .about-info{gap: 1rem;}
+    .about-info > div{width: 170px; height: 100px;}
+    .about-info > div h3{font-size: 28px;}
+    .about-info > div p{font-size: 16px; bottom: 20px;}
+
+    #about-btn{flex-flow: column; gap: .5rem; margin: auto;}
+}
+@media(max-width: 390px){
+    #about-wrapper{flex-flow: column;}
+    .about-text h2, h3, p{text-align: center !important;}
+    .about-text .yellow-divider{margin: auto;}
+
+    .about-info{gap: 1rem;}
+    .about-info > div{width: 150px; height: 105px;}
+    .about-info > div h3{font-size: 28px;}
+    .about-info > div p:not(#about-google-rating-paragraph){font-size: 16px; bottom: 15px;}
+    .about-info > div p{font-size: 16px; bottom: 5px;}
+
+
+    #about-btn{flex-flow: column; gap: .5rem; margin: auto;}
+
+    .dot-divider{display: none;}
+    .about-google-rating-label{display: block;} /*új sorba kerül*/
 }

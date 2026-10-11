@@ -43,7 +43,7 @@ function getData(placeId, callback){
 }
 
 const ratingElement = document.getElementById("about-google-rating");
-
+const ratingCountElement = document.getElementById("about-google-rating-count");
 //HASZNÁLAT
 searchPlaceId("Rábaközi Kft.", function(err, places){
     if(err) return console.error(err)
@@ -52,8 +52,8 @@ searchPlaceId("Rábaközi Kft.", function(err, places){
     getData(places.places[0].id, function(err, place){
         if(err) return console.err(err)
         console.log(place)
-        ratingElement.innerText = `${place.rating} / 5⭐`
-        
+        ratingElement.innerText = `${place.rating} / 5`
+        ratingCountElement.innerText = `${place.userRatingCount}`
     })    
 
 })
