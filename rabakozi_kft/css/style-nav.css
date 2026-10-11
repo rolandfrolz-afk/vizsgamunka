@@ -10,7 +10,6 @@ nav
 }
 
 
-
 #nav-logo {
      
     padding-top: .5rem;
@@ -42,11 +41,10 @@ nav a {
     
     transition: all; transition-delay: 1.s; transition-duration: .3s;
 }
-
 nav a:hover {color: var(--yellowTxt);}
 
-nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 
+nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 #nav-links li:hover {transform: scale(1.08);}
 
 
@@ -71,18 +69,45 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
     transform: translateX(0); visibility: visible; pointer-events: auto; /*behúzza a képernyőre*/
     transition-delay: 0s;
 }
+
+
 #hamburger-menu li{
-    width: 100%;
-    margin-right: auto; 
+    width: 80%; position: relative; 
+    margin-right: auto; margin-left: auto;
     padding: 1.5rem;
     border-bottom: 1px solid white; 
+    
+    transition: all; transition-delay: .1s; transition-duration: .3s;
+}
+#hamburger-menu li:hover{border-bottom: 1px solid var(--yellowTxt);}
+
+
+/*kitölti a li nagy részét, hogy bárhol nyomható legyen, kivétel a logo*/
+#hamburger-menu li a:not(#hamburger-nav-logo) {
+    display: inline-block; width: 100%; height: 100%;
+    text-decoration: none; font-size: 24px; color: var(--grayTxt);
+    padding: 0; 
+
     transition: all; transition-delay: 1.s; transition-duration: .3s;
 }
-#hamburger-menu li:hover{
-    background-color: gray;
-}
+/*HOVER MELLETT ACTIVE-ra IS VONATKOZIK (lenyomás) TELEFONON ÍGY JÓ*/
+#hamburger-menu li a:not(#hamburger-nav-logo):hover, #hamburger-menu li a:not(#hamburger-nav-logo):active { transform: translateX(10px); padding-left: 2rem;}
 
-#hamburger-menu a{font-size: 24px;}
+/*SÁRGA VONAL A SZÖVEG ELÖTT*/
+#hamburger-menu a:not(#hamburger-nav-logo):hover::before, #hamburger-menu a:not(#hamburger-nav-logo):active::before{
+    content: "";
+    display: block;
+    position: absolute; left: 0; top: 50%; transform: translateY(-50%);
+    height: 2px; width: 0px; border-radius: 5px;
+    margin-right: 0px;
+
+    background-color: var(--yellowTxt);
+    transition: all; transition-delay: 1.s; transition-duration: .3s;
+    
+}
+#hamburger-menu a:not(#hamburger-nav-logo):hover::before, #hamburger-menu a:not(#hamburger-nav-logo):active::before{width: 20px; margin-right: 10px;}
+
+
 
 #hamburger-nav-logo {
     
@@ -90,6 +115,7 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
     margin: 0 auto 1rem auto; text-align: center;
     
 }
+
 
 #hamburger-nav-logo img {
     height: 80px; max-height: 100%; 
@@ -110,6 +136,7 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
     padding: 0; border: 0; background: transparent;
 	
 }
+
 #hamburgerButton span {
 	display: block; z-index: 1000; position: relative;
 	height: 5px; width: 30px;
