@@ -85,7 +85,7 @@
 
 @media(min-width: 911px) and (max-width: 1080px){
     #about-wrapper{flex-flow: column;}
-    .about-text h2, h3, p{text-align: center !important;}
+    .about-text h2, .about-text h3, .about-text p{text-align: center !important;}
     .about-text .yellow-divider{margin: auto;}
 
     .about-info{width: 100%; gap: 1rem;}
@@ -96,13 +96,13 @@
 }
 @media(min-width: 511px) and (max-width: 910px){
     #about-wrapper{flex-flow: column;}
-    .about-text h2, h3, p{text-align: center !important;}
+    .about-text h2, .about-text h3, .about-text p{text-align: center !important;}
     .about-text .yellow-divider{margin: auto;}
     
 }
 @media(min-width: 391px) and (max-width: 510px){
     #about-wrapper{flex-flow: column;}
-    .about-text h2, h3, p{text-align: center !important;}
+    .about-text h2, .about-text h3, .about-text p{text-align: center !important;}
     .about-text .yellow-divider{margin: auto;}
 
     .about-info{gap: 1rem;}
@@ -114,7 +114,7 @@
 }
 @media(max-width: 390px){
     #about-wrapper{flex-flow: column;}
-    .about-text h2, h3, p{text-align: center !important;}
+    .about-text h2, .about-text h3, .about-text p{text-align: center !important;}
     .about-text .yellow-divider{margin: auto;}
 
     .about-info{gap: 1rem;}
