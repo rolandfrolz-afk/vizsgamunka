@@ -9,10 +9,12 @@ footer{
 address{
     display: flex;
     gap: 1rem;
-    justify-content: space-between;
+
 
     width: 90%; margin: auto;
     font-style: normal;
+    justify-content:space-evenly;
+    text-align: center;
 }
 
 address h3{text-align: center; font-size: 30px;}
@@ -26,27 +28,20 @@ footer iframe{
 
 .contact-card{
 
-    /*nincsenek a headek egyvonalba*/
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-    align-items: center;
-
-    justify-content: center;
-    display: flex;
-    flex-wrap: wrap;
-
     background-color: var(--aboutInfoCard);
     height: 250px;
     width: 300px;
-    padding: .5rem;
+    padding: 2rem;
     border-radius: 10px;
-
     outline: 1px solid rgb(61, 60, 60);
     
     margin-bottom: 3rem;
+
     box-shadow: 0px 0px 10px 0px #181717;
 }
-.contact-card >h3{
-    display:flex;
+.contact-card h3{
+ 
+    
     font-size: 28px; 
     margin-top:1rem;
 }
