@@ -6,7 +6,6 @@
     <link rel="stylesheet" href="./css/style.css" type="text/css">
     <link rel="stylesheet" href="./css/style-nav.css" type="text/css">
     <link rel="stylesheet" href="./css/about.css" type="text/css">
-    <link rel="stylesheet" href="./css/services.css" type="text/css">
     <link rel="stylesheet" href="./css/footer.css" type="text/css">
     <title>Rábaközi Gumiszerviz</title>
     
@@ -25,7 +24,7 @@
         
         <ul id="nav-links">
 
-            <li class="hide-nav-elements"><a href="#about-jump">Rólunk</a></li><!-- A logo legyen amire rákattintva a főoldalra jutunk -->
+            <li class="hide-nav-elements"><a href="#about">Rólunk</a></li><!-- A logo legyen amire rákattintva a főoldalra jutunk -->
             <li class="hide-nav-elements"><a href="#services">Szolgáltatások</a></li>
             <li class="hide-nav-elements"><a href="#booking">Időpont foglalás</a></li>
             <li class="hide-nav-elements"><a href="#footer">Kapcsolat</a></li>
@@ -36,7 +35,7 @@
         <ul id="hamburger-menu">
 
             <li id="hamburger-nav-logo-item"><a id="hamburger-nav-logo" href="#"><img src="./pics/logo.svg" alt=""></a></li>
-            <li class="hamburger-nav-elements first-li"><a href="#about-jump">Rólunk</a></li><!-- A logo legyen amire rákattintva a főoldalra jutunk -->
+            <li class="hamburger-nav-elements first-li"><a href="#about">Rólunk</a></li><!-- A logo legyen amire rákattintva a főoldalra jutunk -->
             <li class="hamburger-nav-elements"><a href="#services">Szolgáltatások</a></li>
             <li class="hamburger-nav-elements"><a href="#booking">Időpont foglalás</a></li>
             <li class="hamburger-nav-elements last-li"><a href="#footer">Kapcsolat</a></li>
@@ -48,13 +47,12 @@
             <span></span>
         </button>
         
+        <div class="pattern"></div> <!-- CSS a nav css-ben -->
     </nav>
-    <div class="pattern"></div> <!-- CSS a nav css-ben -->
 
     <main>
         <h1>Rábaközi Gumiszerviz</h1>
         
-        <div class="jump" id="about-jump"></div>
         <section id="about">
             <div id="about-wrapper">
                 <article class="about-text">
@@ -92,41 +90,16 @@
             
             
         </section>
+        
 
-        <!-- Szolgáltatások section -->
         <section id="services">
-            <div class="services-container">
-                <div class="services-heading">
-                    <h2 id="services-title">Szolgáltatások</h2>
-                    <span class="services-label">Minden, ami a kerekekhez kell</span>
-                </div>
-
-                <div class="services-grid">
-                    <article class="service-card">
-                        <span class="service-icon"><img src="./pics/ertekesites.svg" alt=""></span>
-                        <h3>Értékesítés</h3>
-                        <p>Gumiabroncsok és keréktárcsák</p>
-                    </article>
-
-                    <article class="service-card">
-                        <span class="service-icon"><img src="./pics/csere-es-javitas.svg" alt=""></span>
-                        <h3>Csere és javítás</h3>
-                        <p>Gyors, szakszerű munka</p>
-                    </article>
-
-                    <article class="service-card">
-                        <span class="service-icon"><img src="./pics/kiegyensulyozas.svg" alt=""></span>
-                        <h3>Kiegyensúlyozás</h3>
-                        <p>Rezgésmentes futás</p>
-                    </article>
-
-                    <article class="service-card">
-                        <span class="service-icon"><img src="./pics/tarolas.svg" alt=""></span>
-                        <h3>Tárolás</h3>
-                        <p>Szezonális gumitárolás</p>
-                    </article>
-                </div>
-            </div>
+            <h2>Szolgáltatások</h2>
+            <ul>
+                <li>Gumiabroncsok és keréktárcsák értékesítése</li>
+                <li>Gumiabroncsok cseréje és javítása</li>
+                <li>Kerék kiegyensúlyozás</li>
+                <li>Gumiabroncsok tárolása</li>
+            </ul>
         </section>
 
     </main>
