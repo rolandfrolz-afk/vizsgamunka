@@ -195,12 +195,14 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 #hamburger-menu #hamburger-nav-logo-item:hover{ background: none; }
 
           
-         
+
 
 
 /*SZALAGMINTA*/
 
 .pattern{
+    display: block;
+    position: absolute; bottom: 0; left: 0; right: 0;
     height: 8px;
     /*1db 0-7px 7-14px egységet ismétel végig*/
     background: repeating-linear-gradient(
