@@ -90,7 +90,7 @@
 }
 
 #services .service-card p {
-    margin: 0;
+    margin: 0 0 1rem 0;
     color: #b5b5b5;
     font-size: 16px;
     line-height: 1.5;
@@ -121,7 +121,7 @@
     }
 
     #services .service-icon{
-        /*margin: auto;*/
+        margin-bottom: .5rem;
     }
 }
 
