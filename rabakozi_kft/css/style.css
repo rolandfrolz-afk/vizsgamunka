@@ -8,10 +8,11 @@
     --navBg: rgba(32, 32, 32, 0.973);
     --hamburgerBg: #262626;
     --footerBg: #252525;
-    --aboutInfoCard: rgb(49, 49, 49);
+    --aboutInfoCard: rgb(39, 38, 38);
+    --feedbackBg: #222121;
 
     --aboutButtonBg: rgb(53, 53, 53);
-    --aboutButtonHoverBg: rgb(85, 85, 85);
+    --aboutButtonHoverBg: rgb(85, 85, 85)0;
 
     --grayTxt: rgb(180, 180, 180);
     --yellowTxt: #F5B700;
@@ -40,7 +41,7 @@ h1{text-align: center; font-size: 50px; font-weight: 900; margin-bottom: 10rem;}
 
 .yellow-divider{
     display: block; 
-    margin-left: 3rem;
+    margin: 1rem auto;
     height: 5px; width: 50px; 
     background-color: var(--yellowTxt); border-radius: 10px;
 }

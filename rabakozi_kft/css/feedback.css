@@ -1,0 +1,64 @@
+#feedbacks{
+    margin: auto; margin-top: 10rem;
+    width: 100%;
+    background-color: var(--feedbackBg);
+    padding: 1rem; 
+    border-radius: 10px;
+}
+
+#feedbacks h2{
+    text-align: center;
+    font-size: 40px;
+    font-weight: 900;
+    margin-bottom: 0;
+}
+#feedbacks .feedback-label{
+    display: block; width: fit-content;
+    padding: 6px 12px; margin: 1.5rem auto; 
+    border: 1px solid #513711;
+    border-radius: 999px;
+    background-color: #2b2110;
+    color: var(--yellowTxt);
+    font-size: 14px;
+    line-height: 1.1;
+}
+#feedback-wrapper{
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+
+}
+
+.feedback-item{
+    background-color: var(--aboutInfoCard); border-radius: 8px;
+    padding: 1rem 1.5rem;
+    flex-basis: 30%;
+    position: relative;
+
+    transition: all; transition-delay: .1s; transition-duration: .2s; 
+}
+.feedback-item:hover{
+    transform: translateY(-5px);
+}
+
+.feedback-item h3{
+    margin-top: 0;
+}
+
+.feedback-item .feedback-item-rating{
+    
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 1rem;
+}
+
+.feedback-item .feedback-item-desc{
+    text-align: left;
+    margin-bottom: 2rem;
+}
+
+.feedback-item-time{
+    position: absolute;
+    right: 15px;
+    bottom: 5px
+}

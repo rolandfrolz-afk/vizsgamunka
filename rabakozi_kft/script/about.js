@@ -44,6 +44,7 @@ function getData(placeId, callback){
 
 const ratingElement = document.getElementById("about-google-rating");
 const ratingCountElement = document.getElementById("about-google-rating-count");
+const feedbackWrapper = document.getElementById("feedback-wrapper")
 //HASZNÁLAT
 searchPlaceId("Rábaközi Kft.", function(err, places){
     if(err) return console.error(err)
@@ -52,8 +53,28 @@ searchPlaceId("Rábaközi Kft.", function(err, places){
     getData(places.places[0].id, function(err, place){
         if(err) return console.err(err)
         console.log(place)
-        ratingElement.innerText = `${place.rating} / 5`
-        ratingCountElement.innerText = `${place.userRatingCount}`
+        ratingElement.innerText = `${place?.rating} / 5`
+        ratingCountElement.innerText = `${place?.userRatingCount}`
+
+        //vélemények feltöltése
+        for (const review of place?.reviews) {
+            let name = review?.authorAttribution?.displayName
+            let rating = ""
+            //annyiszor fűzzük hozzá a képet ahány értékelést adtak
+            for (let index = 0; index < review?.rating; index++) {
+                rating += `<img src="./pics/ertekeles-csillag.svg" alt="Értékelés_csillag">`
+            }
+            feedbackWrapper.innerHTML += 
+            `
+            <article class="feedback-item">
+                <h3>${name} <p class="feedback-item-rating">${rating}</p></h3>
+                <p class="feedback-item-desc">,, ${review?.originalText?.text} "</p>
+                <p class="feedback-item-time">${review?.relativePublishTimeDescription}</p>
+            </article>
+            `
+            
+        }
+
     })    
 
 })

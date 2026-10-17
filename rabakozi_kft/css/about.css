@@ -21,7 +21,7 @@
     font-size: 28px; text-align: left; margin: 2rem 0 .5rem 0;
     font-weight: 700;
 }
-.about-text span:not(.yellow-divider){color: var(--yellowTxt);}
+.about-text span:not(.yellow-divider-about){color: var(--yellowTxt);}
 
 
 .about-info{
@@ -80,13 +80,19 @@
     cursor: pointer;
 }
 
+.yellow-divider-about{
+    display: block; 
+    margin-left: 3rem;
+    height: 5px; width: 50px; 
+    background-color: var(--yellowTxt); border-radius: 10px;
+}
 
 /*MEDIA QUERIES*/
 
 @media(min-width: 911px) and (max-width: 1080px){
     #about-wrapper{flex-flow: column;}
     .about-text h2, .about-text h3, .about-text p{text-align: center !important;}
-    .about-text .yellow-divider{margin: auto;}
+    .about-text .yellow-divider-about{margin: auto;}
 
     .about-info{width: 100%; gap: 1rem;}
     .about-info > div{width: 22%; height: 100px;}
@@ -97,13 +103,13 @@
 @media(min-width: 511px) and (max-width: 910px){
     #about-wrapper{flex-flow: column;}
     .about-text h2, .about-text h3, .about-text p{text-align: center !important;}
-    .about-text .yellow-divider{margin: auto;}
+    .about-text .yellow-divider-about{margin: auto;}
     
 }
 @media(min-width: 391px) and (max-width: 510px){
     #about-wrapper{flex-flow: column;}
     .about-text h2, .about-text h3, .about-text p{text-align: center !important;}
-    .about-text .yellow-divider{margin: auto;}
+    .about-text .yellow-divider-about{margin: auto;}
 
     .about-info{gap: 1rem;}
     .about-info > div{width: 170px; height: 100px;}
@@ -115,7 +121,7 @@
 @media(max-width: 390px){
     #about-wrapper{flex-flow: column;}
     .about-text h2, .about-text h3, .about-text p{text-align: center !important;}
-    .about-text .yellow-divider{margin: auto;}
+    .about-text .yellow-divider-about{margin: auto;}
 
     .about-info{gap: 1rem;}
     .about-info > div{width: 150px; height: 105px;}
@@ -129,3 +135,4 @@
     .dot-divider{display: none;}
     .about-google-rating-label{display: block;} /*új sorba kerül*/
 }
+
