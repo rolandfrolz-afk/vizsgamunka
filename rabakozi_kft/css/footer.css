@@ -1,7 +1,15 @@
 footer{
     background-color: var(--footerBg);
-    width: 100%;
+    margin:auto; 
+    width: 95%;
+    height: 90%;
     padding: 1rem;
+    border: 1px solid rgb(61, 60, 60);
+    border-radius: 20px;
+    margin-bottom: 3rem;
+
+   
+    
 }
 
 footer h2{
@@ -11,6 +19,16 @@ footer h2{
 }
 
 address{
+
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10rem;
+    width: 75%;
+    margin: auto;
+    font-style: normal;
+    text-align: left;
+    /*
     display: flex;
     gap: 1rem;
 
@@ -18,7 +36,7 @@ address{
     width: 90%; margin: auto;
     font-style: normal;
     justify-content:space-evenly;
-    text-align: left;
+    text-align: left;*/
 }
 
 address h3{
@@ -34,10 +52,10 @@ footer iframe{
 }
 
 .contact-card{
-
+    
     background-color: var(--aboutInfoCard);
-    height: 250px;
-    width: 300px;
+    min-height: 250px;
+    min-width: 300px;
     padding: 2rem;
     border-radius: 10px;
     outline: 1px solid rgb(61, 60, 60);
@@ -59,3 +77,27 @@ footer iframe{
     cursor:default;
 }
 
+#footer .footer-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    margin-bottom: 16px;
+    border-radius: 14px;
+    background-color: #2b2110;
+    color: var(--yellowTxt);
+    font-size: 22px;
+    line-height: 1;
+}
+
+/* Rövid narancssárga vonal a cím alatt */
+#services #services-title::after {
+    content: "";
+    display: block;
+    width: 44px;
+    height: 4px;
+    margin: .5rem auto 2rem auto;
+    border-radius: 4px;
+    background-color: var(--yellowTxt);
+}
