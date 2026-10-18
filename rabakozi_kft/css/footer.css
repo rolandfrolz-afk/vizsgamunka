@@ -21,7 +21,10 @@ address{
     text-align: left;
 }
 
-address h3{text-align: center; font-size: 30px;}
+address h3{
+    text-align: center; 
+    font-size: 30px;
+}
 
 
 footer iframe{
