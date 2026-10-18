@@ -40,7 +40,7 @@ address{
 }
 
 address h3{
-    text-align: center; 
+    text-align: left; 
     font-size: 30px;
 }
 
@@ -100,4 +100,16 @@ footer iframe{
     margin: .5rem auto 2rem auto;
     border-radius: 4px;
     background-color: var(--yellowTxt);
+}
+
+
+.footer-label{
+    display: block; width: fit-content;
+    padding: 6px 12px; margin: 1.5rem auto; 
+    border: 1px solid #513711;
+    border-radius: 999px;
+    background-color: #2b2110;
+    color: var(--yellowTxt);
+    font-size: 14px;
+    line-height: 1.1;
 }
