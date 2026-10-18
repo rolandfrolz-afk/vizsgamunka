@@ -67,9 +67,12 @@ searchPlaceId("Rábaközi Kft.", function(err, places){
             feedbackWrapper.innerHTML += 
             `
             <article class="feedback-item">
+                <img src="./pics/feedback-profil.svg" alt="Profilkep ikon" class="feedback-item-prfile">
                 <h3>${name} <p class="feedback-item-rating">${rating}</p></h3>
+                <span class="feedback-item-divider"></span>
                 <p class="feedback-item-desc">,, ${review?.originalText?.text} "</p>
-                <p class="feedback-item-time">${review?.relativePublishTimeDescription}</p>
+                <span class="feedback-item-divider"></span>
+                <p class="feedback-item-time"><img class="feedback-item-time-icon" src="./pics/feedback-time.svg" alt="Ora ikon"> ${review?.relativePublishTimeDescription}</p>
             </article>
             `
             

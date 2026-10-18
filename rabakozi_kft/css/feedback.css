@@ -22,6 +22,17 @@
     font-size: 14px;
     line-height: 1.1;
 }
+
+#feedback-info{
+    padding: 1rem 5rem; margin: auto; margin-bottom: 3rem;
+    width: 90%;
+    background-color: var(--aboutInfoCard);
+    border-radius: 8px;
+}
+.feedback-info-title{
+    font-size: 40px;
+}
+
 #feedback-wrapper{
     display: flex;
     gap: 1rem;
@@ -32,7 +43,7 @@
 .feedback-item{
     background-color: var(--aboutInfoCard); border-radius: 8px;
     padding: 1rem 1.5rem;
-    flex-basis: 30%;
+    width: 350px;
     position: relative;
 
     transition: all; transition-delay: .1s; transition-duration: .2s; 
@@ -53,12 +64,24 @@
 }
 
 .feedback-item .feedback-item-desc{
-    text-align: left;
-    margin-bottom: 2rem;
+    display: block;
+    text-align: center;
+    margin: 2rem auto;
+    max-height: 30%;
+    height: 30%;
 }
 
 .feedback-item-time{
-    position: absolute;
-    right: 15px;
-    bottom: 5px
+    
+    display: flex; align-items: center; gap: 4px;
+    justify-self: flex-end;
+
+}
+.feedback-item-time-icon{display: inline-block;}
+
+.feedback-item-divider{
+    display: block;
+    width: 80%; margin: auto;
+    height: 2px;
+    background-color: var(--grayDivider);
 }
