@@ -63,11 +63,13 @@ searchPlaceId("Rábaközi Kft.", function(err, places){
 
         feedbackRating.innerHTML = 
         `
-        ${place?.rating} <span class="feedback-info-rating-count">&middot; ${place?.userRatingCount} Google értékelés</span>
+        ${place?.rating} / 5 <span class="feedback-info-rating-count"><span class="feedback-dot-divider">&middot</span> ${place?.userRatingCount} Google értékelés</span>
         `
 
-        //VÉLEMÉNYEK FELTÖLTÉSE
+        //VÉLEMÉNYEK FELTÖLTÉSE --- FIXEN 5db VAN
+        let index = 0
         for (const review of place?.reviews) {
+            if(index === 4){break;}
             let name = review?.authorAttribution?.displayName
             let rating = ""
             //annyiszor fűzzük hozzá a képet ahány értékelést adtak
@@ -85,8 +87,9 @@ searchPlaceId("Rábaközi Kft.", function(err, places){
                 <p class="feedback-item-time"><img class="feedback-item-time-icon" src="./pics/feedback-time.svg" alt="Ora ikon"> ${review?.relativePublishTimeDescription}</p>
             </article>
             `
-            
+            index++
         }
+        
 
     })    
 
