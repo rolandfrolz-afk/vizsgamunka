@@ -8,7 +8,7 @@
 
 #feedbacks h2{
     text-align: center;
-    font-size: 40px;
+    font-size: 44px;
     font-weight: 900;
     margin-bottom: 0;
 }
@@ -72,14 +72,15 @@
     display: flex;
     gap: 1rem;
     flex-wrap: wrap;
-    justify-content: center;
+    justify-content: center; 
+    
 }
 
 .feedback-item{
     background-color: var(--aboutInfoCard); 
     border-radius: 8px; border: 1px solid var(--grayHoverBg);
     padding: 1rem 1.5rem;
-    width: 350px;
+    width: 350px; 
     position: relative;
 
     transition: all; transition-delay: .1s; transition-duration: .2s; 
@@ -121,6 +122,9 @@
     height: 2px;
     background-color: var(--grayDivider);
 }
+
+/*CSAK KETTESÉVEL TÖRDELŐDJÖN*/
+@media(min-width: 1114px) and (max-width: 1480px){#feedback-wrapper{padding: 0 15%;}}
 
 
 @media(max-width: 845px){
