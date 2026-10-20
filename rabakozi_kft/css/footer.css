@@ -41,26 +41,35 @@ display: block;
     transparent 4px 8px
   );
 }
+
 .opening-day, .opening-hours, .opening-day-sunday, .opening-hours-sunday{
     font-size: 18px;
     font-family: 'Manrope', sans-serif;
 }
+
 .opening-hours{
     
     text-align: right;
 }
+
 .opening-day{
     text-align: left;
 }
+
 .contact-hours-divider{
-    display:flex;
-    margin:  0 auto;
-    padding: 0;
+    margin: 0 auto;
+    display: block;
     width: 2px; 
     height: 50px;
-    color: var(--grayDivider);
     background-color: var(--grayDivider);
 }
+.row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
 .contact-card-title{
     font-size: 18px;
     font-family: 'Manrope', sans-serif;
