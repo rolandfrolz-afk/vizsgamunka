@@ -27,3 +27,42 @@ document.addEventListener('click', (event) => {
     setMenuOpen(false);
   }
 });
+
+// VILÁGOS / SÖTÉT MÓD GOMB //
+//---------------------------//
+
+const themeButton = document.getElementById("themeButton")
+const themeButtonImg = document.getElementById("themeButton").getElementsByTagName("img")[0]
+const root = document.getElementsByTagName("html")[0]
+
+
+//BEÁLLÍTÁS AZ OLDAL BETÖLTÉSEKOR 
+
+//csak akkor állítsa be, ha van értéke (ha még nem létezne akkor null értéket adna hozzá)
+let savedTheme = localStorage.getItem("theme")
+if(savedTheme){root.dataset.theme = localStorage.getItem("theme")}
+
+//KÉP BEÁLLÍTÁSA BETÖLTÉSKOR
+localStorage.getItem("theme") ? themeButtonImg.src = "./pics/darkmode-icon.svg": themeButtonImg.src = "./pics/lightmode-icon.svg" ;
+
+//TÉMA ÉS KÉP ÁLLÍTÁSA GOMBNYOMÁSKOR
+themeButton.onclick = () =>{
+
+  //TÉMA VÁLTÁSA
+  if(!root.dataset.theme){
+
+    root.dataset.theme = "light"
+    localStorage.setItem("theme","light")
+
+  }
+  else{
+    root.dataset.theme = ""
+    localStorage.setItem("theme","") // "" = dark
+
+  }
+
+  //GOMB KÉPÉNEK VÁLTÁSA
+  if(localStorage.getItem("theme") == "light"){themeButtonImg.src = "./pics/darkmode-icon.svg"}
+  else{themeButtonImg.src = "./pics/lightmode-icon.svg"}
+
+}

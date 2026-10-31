@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="#F5B700" stroke-width="1.8">
+  <!-- Külső keret kör -->
+  <circle cx="12" cy="12" r="10" />
+  
+  <!-- Nap közepe -->
+  <circle cx="12" cy="12" r="2.8" />
+  
+  <!-- 4 Fő napsugár (Nagyobb gap a külső körtől) -->
+  <line x1="12" y1="4.5" x2="12" y2="7.2" />
+  <line x1="12" y1="16.8" x2="12" y2="19.5" />
+  <line x1="4.5" y1="12" x2="7.2" y2="12" />
+  <line x1="16.8" y1="12" x2="19.5" y2="12" />
+  
+  <!-- 4 Átlós rövidebb napsugár -->
+  <line x1="7.33" y1="7.33" x2="8.61" y2="8.61" />
+  <line x1="15.39" y1="15.39" x2="16.67" y2="16.67" />
+  <line x1="7.33" y1="16.67" x2="8.61" y2="15.39" />
+  <line x1="15.39" y1="8.61" x2="16.67" y2="7.33" />
+</svg>

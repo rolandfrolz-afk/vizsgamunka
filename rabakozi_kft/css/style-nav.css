@@ -74,7 +74,7 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 #hamburger-menu li{
     width: 80%; position: relative; 
     margin-right: auto; margin-left: auto;
-    padding: 1.5rem;
+    padding: 0;
     border-bottom: 1px solid white; 
     
     transition: all; transition-delay: .1s; transition-duration: .3s;
@@ -86,12 +86,12 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 #hamburger-menu li a:not(#hamburger-nav-logo) {
     display: inline-block; width: 100%; height: 100%;
     text-decoration: none; font-size: 24px; color: var(--grayTxt);
-    padding: 0; 
+    padding: 1.5rem; 
 
     transition: all; transition-delay: 1.s; transition-duration: .3s;
 }
 /*HOVER MELLETT ACTIVE-ra IS VONATKOZIK (lenyomás) TELEFONON ÍGY JÓ*/
-#hamburger-menu li a:not(#hamburger-nav-logo):hover, #hamburger-menu li a:not(#hamburger-nav-logo):active { transform: translateX(10px); padding-left: 2rem;}
+#hamburger-menu li a:not(#hamburger-nav-logo):hover, #hamburger-menu li a:not(#hamburger-nav-logo):active { transform: translateX(20px); padding-left: 2rem;}
 
 /*SÁRGA VONAL A SZÖVEG ELÖTT*/
 #hamburger-menu a:not(#hamburger-nav-logo):hover::before, #hamburger-menu a:not(#hamburger-nav-logo):active::before{
@@ -128,6 +128,31 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 .last-li{margin-bottom: 50vh !important;}
 .first-li{margin-top: 7.5rem;} /*used in media queries*/
 
+/*LIGTHMODE/DARKMODE GOMB*/
+/*-------------------*/
+
+#themeButton{
+    background: none; border: none;
+    position: absolute; top: 50%; transform: translateY(-50%) ;right: 80px;
+    padding: 0;
+    z-index: 1000;
+
+    transition: all; transition-delay: 1.s; transition-duration: .3s;
+}
+#themeButton:hover{
+    transform: translateY(-50%) rotate(180deg);
+    cursor: pointer;
+}
+
+#themeButton img{
+    width: 40px; height: 40px;
+    display: block;
+}
+
+
+
+/*HAMBURGER MENÜ GOMB*/
+/*-------------------*/
 #hamburgerButton {
 	display: none; z-index: 1000;
 	cursor: pointer;

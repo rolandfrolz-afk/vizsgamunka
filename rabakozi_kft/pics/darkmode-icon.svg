@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="#F5B700" stroke-width="1.8">
+  <!-- Külső keret kör -->
+  <circle cx="12" cy="12" r="10" />
+  <!-- Félhold alakzat -->
+  <path d="M 14.8 7.2 A 6 6 0 1 1 8.2 16.8 A 6.8 6.8 0 0 0 14.8 7.2 Z" />
+</svg>

@@ -12,12 +12,20 @@
     --feedbackBg: #222121;
 
     --aboutButtonBg: rgb(53, 53, 53);
-    --aboutButtonHoverBg: rgb(85, 85, 85)0;
+    --aboutButtonHoverBg: rgb(85, 85, 85);
 
     --grayTxt: rgb(180, 180, 180);
     --grayDivider: rgb(94, 94, 94);
     --grayHoverBg: rgb(50, 49, 49);
     --yellowTxt: #F5B700;
+}
+[data-theme="light"]{
+    --bodyBg: white;
+    --navBg: white;
+    --hamburgerBg: white;
+    --footerBg: white;
+    --aboutInfoCard: white;
+    --feedbackBg: white;
 }
 
 html{scroll-behavior: smooth;}
