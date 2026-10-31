@@ -15,10 +15,10 @@
 #feedbacks .feedback-label{
     display: block; width: fit-content;
     padding: 6px 12px; margin: 1.5rem auto; 
-    border: 1px solid #513711;
+    border: 1px solid var(--labelBorderColor);
     border-radius: 999px;
-    background-color: #2b2110;
-    color: var(--yellowTxt);
+    background-color: var(--labelBg);
+    color: var(--labelTxt);
     font-size: 14px;
     line-height: 1.1;
 }
@@ -28,7 +28,7 @@
     width: 100%;
     /*background-color: var(--aboutInfoCard);*/
     /*border-radius: 8px;*/
-    border-bottom: 2px solid var(--grayHoverBg);
+    border-bottom: 2px solid var(--borderColor);
     display: flex; gap: 2rem; align-items: center; justify-content: center;
 }
 .feedback-info-title{
@@ -43,7 +43,7 @@
     display: block;
     width: 2px; height: 100px;
     border-radius: 10px;
-    background-color: var(--grayDivider);  
+    background-color: var(--borderColor);  
     
 }
 
@@ -51,14 +51,14 @@
     display: flex; align-items: center; gap: .5rem;
     color: var(--grayTxt); font-size: 20px;
     
-    border: 1px solid var(--grayTxt); border-radius: 8px;
+    border: 1px solid var(--grayDivider); border-radius: 8px;
     padding: 1rem;
 
     transition: all; transition-delay: .1s; transition-duration: .2s;
 }
 .feedback-info-button:hover{
     color: white;
-    background-color: var(--grayHoverBg);
+    background-color: var(--buttonHoverBg);
 }
 
 
@@ -77,8 +77,8 @@
 }
 
 .feedback-item{
-    background-color: var(--aboutInfoCard); 
-    border-radius: 8px; border: 1px solid var(--grayHoverBg);
+    background-color: var(--cardBg); 
+    border-radius: 8px; border: 1px solid var(--borderColor);
     padding: 1rem 1.5rem;
     width: 350px; 
     position: relative;

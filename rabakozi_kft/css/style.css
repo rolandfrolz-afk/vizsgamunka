@@ -8,31 +8,51 @@
     --navBg: rgba(32, 32, 32, 0.973);
     --hamburgerBg: #262626;
     --footerBg: #252525;
-    --aboutInfoCard: rgb(39, 38, 38);
+    --cardBg: rgb(39, 38, 38);
     --feedbackBg: #222121;
+    --iconBg: #2b2110;
 
-    --aboutButtonBg: rgb(53, 53, 53);
-    --aboutButtonHoverBg: rgb(85, 85, 85);
+    --buttonBg: rgb(53, 53, 53);
+    --buttonHoverBg: rgb(85, 85, 85);
 
+    --borderColor: rgb(50, 49, 49);
+    --labelBorderColor: #513711;
+    --labelBg: #2b2110;
+
+    --mainTxt: #f5f5f5;
     --grayTxt: rgb(180, 180, 180);
     --grayDivider: rgb(94, 94, 94);
     --grayHoverBg: rgb(50, 49, 49);
     --yellowTxt: #F5B700;
+    --labelTxt: #F5B700;
 }
 [data-theme="light"]{
-    --bodyBg: white;
-    --navBg: white;
-    --hamburgerBg: white;
+
+    --bodyBg: #FAF8F3;
+    --navBg: #FFFFFF;
+    --hamburgerBg: rgb(156, 156, 156);
     --footerBg: white;
-    --aboutInfoCard: white;
-    --feedbackBg: white;
+    --cardBg: white;
+    --feedbackBg: #F3EFE5;
+    --iconBg: #FFF1CC;
+
+    --buttonBg: #eae7dd;
+    --buttonHoverBg: #eee6ca;
+
+    --borderColor: #E6E1D5;
+    --labelBorderColor: #F2DB9B;
+    --labelBg: #FFF4D6;
+    
+    --mainTxt: #1A1A1A;
+    --labelTxt: #A56A00;
+    --grayDivider: #E6E1D5;
 }
 
 html{scroll-behavior: smooth;}
 
 body{
     background-color: var(--bodyBg);
-    color: white;
+    color: var(--mainTxt);
     font-family: sans-serif;
     margin: 0; 
     position: relative;

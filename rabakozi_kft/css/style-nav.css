@@ -37,7 +37,7 @@ nav
 }
 
 nav a {
-    text-decoration: none; color: white; font-size: 26px; 
+    text-decoration: none; color: var(--mainTxt); font-size: 26px; 
     
     transition: all; transition-delay: 1.s; transition-duration: .3s;
 }
@@ -167,7 +167,7 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 	height: 5px; width: 30px;
 	
 	margin-bottom: 5px;
-	background: #fff; border-radius: 10px;
+	background: var(--mainTxt); border-radius: 10px;
 	
 	transition: all; transition-delay: 1.s; transition-duration: .3s;
 }

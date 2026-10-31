@@ -32,7 +32,7 @@
     gap: 2rem;
 }
 .about-info > div{
-    background-color: var(--aboutInfoCard);
+    background-color: var(--cardBg);
     width: 210px; height: 120px;
     
     border-radius: 10px;
@@ -58,7 +58,7 @@
     
     position: absolute; bottom: 25px; left: 5px;
 }
-.about-info > div p #about-google-rating-count{color: white;}
+.about-info > div p #about-google-rating-count{color: var(--mainTxt);}
 
 #about-btn{
     display: flex; gap: 1rem;
@@ -67,16 +67,16 @@
 }
 
 #about-btn a{
-    border: 1px solid gray; border-radius: 8px;
+    border: 1px solid var(--borderColor); border-radius: 8px;
     padding: 1rem; 
-    color: white; background-color: var(--aboutButtonBg);
+    color: var(--mainTxt); background-color: var(--buttonBg);
     font-size: 18px;
 
     transition: all; transition-duration: .3s; transition-delay: .1s;
 }
 #about-btn a:hover{
     transform: scale(1.05);
-    background-color: var(--aboutButtonHoverBg);
+    background-color: var(--buttonHoverBg);
     cursor: pointer;
 }
 
