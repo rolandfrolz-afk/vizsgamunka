@@ -123,7 +123,7 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 
 #themeButton{
     background: none; border: none;
-    position: absolute; top: 50%; transform: translateY(-50%) ;right: 80px;
+    position: absolute; top: 43px; right: 100px;
     padding: 0;
     z-index: 1000;
 
@@ -138,6 +138,26 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
     width: 40px; height: 40px;
     display: block;
 }
+
+
+#loginButton{
+    background: none; border: none;
+    position: absolute; top: 50%; transform: translateY(-50%) ;right: 80px;
+    padding: 0;
+    z-index: 800;
+
+    transition: all; transition-delay: 1.s; transition-duration: .3s;
+}
+#loginButton:hover{
+    /*transform: translateY(-50%) rotate(180deg);*/
+    cursor: pointer;
+}
+
+#loginButton img{
+    width: 40px; height: 40px;
+    display: block;
+}
+
 
 
 
