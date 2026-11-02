@@ -72,6 +72,8 @@
     color: var(--mainTxt); background-color: var(--buttonBg);
     font-size: 18px;
 
+    display: flex; align-items: center; gap: 5px;
+
     transition: all; transition-duration: .3s; transition-delay: .1s;
 }
 #about-btn a:hover{
@@ -79,6 +81,8 @@
     background-color: var(--buttonHoverBg);
     cursor: pointer;
 }
+
+#about-btn img{display: inline-block;}
 
 .yellow-divider-about{
     display: block; 
