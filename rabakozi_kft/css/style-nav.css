@@ -26,16 +26,6 @@ nav
 #nav-logo img:hover {transform: scale(1.07);}
 
 
-
-#nav-links {
-    display: flex; align-items: center; gap: 1.5rem;
-    
-    list-style: none;
-    margin: 0; 
-    padding: 0; 
-    height: 100%; 
-}
-
 nav a {
     text-decoration: none; color: var(--mainTxt); font-size: 26px; 
     
@@ -154,7 +144,7 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 /*HAMBURGER MENÜ GOMB*/
 /*-------------------*/
 #hamburgerButton {
-	display: none; z-index: 1000;
+	display: inline-block; z-index: 1000;
 	cursor: pointer;
     margin-left: 2rem;
     position: absolute; top: 50%; transform: translateY(-50%) ;right: 30px;
@@ -178,12 +168,6 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 #hamburgerButton.active span:nth-child(2) {opacity: 0; } /*tűnjön el ha X-é alakul, mert ez a középső*/
 #hamburgerButton.active span:nth-child(3) {transform: translateY(-10px) rotate(-45deg);}
 
-@media(max-width:1600px)
-{
-    .hide-nav-elements{display: none;}
-    #hamburgerButton{display: inline-block;}
-
-}
 
 
 @media(max-width:600px)
