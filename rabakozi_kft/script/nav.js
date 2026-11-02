@@ -19,11 +19,13 @@ for (const element of hamburgerMenuLinks) {
 
 // A menü bezárása, ha a felhasználó a menün kívülre kattint
 document.addEventListener('click', (event) => {
-  if (
+  if 
+  (
     hamburgerMenu.classList.contains('is-open') &&
     !hamburgerMenu.contains(event.target) &&
     !hamburgerButton.contains(event.target)
-  ) {
+  ) 
+  {
     setMenuOpen(false);
   }
 });
@@ -31,10 +33,10 @@ document.addEventListener('click', (event) => {
 // VILÁGOS / SÖTÉT MÓD GOMB //
 //---------------------------//
 
+const root = document.getElementsByTagName("html")[0]
 const themeButton = document.getElementById("themeButton")
 const themeButtonImg = document.getElementById("themeButton").getElementsByTagName("img")[0]
-const root = document.getElementsByTagName("html")[0]
-
+const logo = document.getElementById("nav-logo").getElementsByTagName("img")[0]
 
 //BEÁLLÍTÁS AZ OLDAL BETÖLTÉSEKOR 
 
@@ -42,10 +44,14 @@ const root = document.getElementsByTagName("html")[0]
 let savedTheme = localStorage.getItem("theme")
 if(savedTheme){root.dataset.theme = localStorage.getItem("theme")}
 
-//KÉP BEÁLLÍTÁSA BETÖLTÉSKOR
+//GOMB BEÁLLÍTÁSA BETÖLTÉSKOR
 localStorage.getItem("theme") ? themeButtonImg.src = "./pics/darkmode-icon.svg": themeButtonImg.src = "./pics/lightmode-icon.svg" ;
 
-//TÉMA ÉS KÉP ÁLLÍTÁSA GOMBNYOMÁSKOR
+//LOGO BEÁLLÍTÁSA BETÖLTÉSKOR
+if(savedTheme === "light"){logo.src = "./pics/logo-lightmode.svg"}
+else{logo.src = "./pics/logo.svg"}
+
+//TÉMA ÉS GOMB ÁLLÍTÁSA GOMBNYOMÁSKOR
 themeButton.onclick = () =>{
 
   //TÉMA VÁLTÁSA
@@ -62,7 +68,11 @@ themeButton.onclick = () =>{
   }
 
   //GOMB KÉPÉNEK VÁLTÁSA
-  if(localStorage.getItem("theme") == "light"){themeButtonImg.src = "./pics/darkmode-icon.svg"}
+  if(root.dataset.theme == "light"){themeButtonImg.src = "./pics/darkmode-icon.svg"}
   else{themeButtonImg.src = "./pics/lightmode-icon.svg"}
-
+  
+  //LOGO VÁLTÁSA
+  if(root.dataset.theme == "light"){logo.src = "./pics/logo-lightmode.svg"}
+  else{logo.src = "./pics/logo.svg"}
+  
 }

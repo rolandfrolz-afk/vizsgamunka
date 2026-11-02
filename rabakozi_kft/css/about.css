@@ -38,7 +38,7 @@
     border-radius: 10px;
     position: relative;
 
-    outline: 1px solid rgb(78, 78, 78);
+    outline: 1px solid var(--borderColor);
     transition: all; transition-duration: .3s; transition-delay: .1s;
 }
 .about-info > div:hover{transform: scale(1.02); cursor:default;}

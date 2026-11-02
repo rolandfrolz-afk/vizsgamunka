@@ -5,47 +5,65 @@
 /*COLOR VARIABLES*/
 :root{
     --bodyBg: #181717;
-    --navBg: rgba(32, 32, 32, 0.973);
-    --hamburgerBg: #262626;
     --footerBg: #252525;
     --cardBg: rgb(39, 38, 38);
-    --feedbackBg: #222121;
+    --secondaryBodyBg: #222121;
+    --secondaryCardBg: rgb(39, 38, 38);
     --iconBg: #2b2110;
 
     --buttonBg: rgb(53, 53, 53);
     --buttonHoverBg: rgb(85, 85, 85);
+    --secondaryButtonBg: rgb(49, 49, 49);
+
+    --navBg: rgba(32, 32, 32, 0.973);
+    --hamburgerBg: #262626;
+    --menuLinkBorder: #f5f5f5; --menuLinkBorderHover: #F5B700;
+    --menuLinkTxt: rgb(180, 180, 180);
 
     --borderColor: rgb(50, 49, 49);
     --labelBorderColor: #513711;
     --labelBg: #2b2110;
 
     --mainTxt: #f5f5f5;
+    --secondaryTxt: rgb(180, 180, 180);
     --grayTxt: rgb(180, 180, 180);
     --grayDivider: rgb(94, 94, 94);
     --grayHoverBg: rgb(50, 49, 49);
     --yellowTxt: #F5B700;
     --labelTxt: #F5B700;
+
+    --scrollBar: #F5B700;
+    --scrollBarBg: rgb(39, 38, 38);
 }
 [data-theme="light"]{
 
     --bodyBg: #FAF8F3;
-    --navBg: #FFFFFF;
-    --hamburgerBg: rgb(156, 156, 156);
+    --secondaryBodyBg: #F3EFE5;
     --footerBg: white;
     --cardBg: white;
-    --feedbackBg: #F3EFE5;
+    --secondaryCardBg: #fffcf5;
     --iconBg: #FFF1CC;
+    
+    --navBg: #fcf5e8eb;
+    --hamburgerBg: white;
+    --menuLinkBorder: #cdc7bb; --menuLinkBorderHover: #111111;
+    --menuLinkTxt: #3D3D3D;
 
-    --buttonBg: #eae7dd;
-    --buttonHoverBg: #eee6ca;
+    --buttonBg: #f2b41837;
+    --buttonHoverBg: #e5a30a48;
+    --secondaryButtonBg: #ede3cb;
 
-    --borderColor: #E6E1D5;
+    --borderColor: #a56b002e;
     --labelBorderColor: #F2DB9B;
     --labelBg: #FFF4D6;
     
     --mainTxt: #1A1A1A;
+    --secondaryTxt: #3D3D3D;
     --labelTxt: #A56A00;
     --grayDivider: #E6E1D5;
+
+    --scrollBar: #f0c435;
+    --scrollBarBg: #f0c4353f;
 }
 
 html{scroll-behavior: smooth;}
@@ -77,3 +95,13 @@ h1{text-align: center; font-size: 50px; font-weight: 900; margin-bottom: 10rem;}
 }
 
 .jump{display: block; height: 127px;}
+
+/*SCROLLBAR STYLES*/
+::-webkit-scrollbar {width: 8px;}
+
+::-webkit-scrollbar-track {background: var(--scrollBarBg);}
+
+::-webkit-scrollbar-thumb {
+    background: var(--scrollBar);
+    border-radius: 6px;
+}

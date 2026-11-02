@@ -1,7 +1,7 @@
 #feedbacks{
     margin: auto; margin-top: 10rem;
     width: 100%;
-    background-color: var(--feedbackBg);
+    background-color: var(--secondaryBodyBg);
     padding: 1rem; 
     
 }
@@ -49,16 +49,16 @@
 
 .feedback-info-button{
     display: flex; align-items: center; gap: .5rem;
-    color: var(--grayTxt); font-size: 20px;
+    color: var(--secondaryTxt); font-size: 20px;
     
-    border: 1px solid var(--grayDivider); border-radius: 8px;
+    border: 2px solid var(--borderColor); border-radius: 8px;
     padding: 1rem;
 
     transition: all; transition-delay: .1s; transition-duration: .2s;
 }
 .feedback-info-button:hover{
-    color: white;
-    background-color: var(--buttonHoverBg);
+    color: var(--mainTxt);
+    background-color: var(--secondaryButtonBg);
 }
 
 
@@ -77,7 +77,7 @@
 }
 
 .feedback-item{
-    background-color: var(--cardBg); 
+    background-color: var(--secondaryCardBg); 
     border-radius: 8px; border: 1px solid var(--borderColor);
     padding: 1rem 1.5rem;
     width: 350px; 

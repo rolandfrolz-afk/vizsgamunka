@@ -75,17 +75,17 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
     width: 80%; position: relative; 
     margin-right: auto; margin-left: auto;
     padding: 0;
-    border-bottom: 1px solid white; 
+    border-bottom: 1px solid var(--menuLinkBorder); 
     
     transition: all; transition-delay: .1s; transition-duration: .3s;
 }
-#hamburger-menu li:hover{border-bottom: 1px solid var(--yellowTxt);}
+#hamburger-menu li:hover{border-bottom: 1px solid var(--menuLinkBorderHover);}
 
 
 /*kitölti a li nagy részét, hogy bárhol nyomható legyen, kivétel a logo*/
 #hamburger-menu li a:not(#hamburger-nav-logo) {
     display: inline-block; width: 100%; height: 100%;
-    text-decoration: none; font-size: 24px; color: var(--grayTxt);
+    text-decoration: none; font-size: 24px; color: var(--menuLinkTxt);
     padding: 1.5rem; 
 
     transition: all; transition-delay: 1.s; transition-duration: .3s;
@@ -140,7 +140,7 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
     transition: all; transition-delay: 1.s; transition-duration: .3s;
 }
 #themeButton:hover{
-    transform: translateY(-50%) rotate(180deg);
+    /*transform: translateY(-50%) rotate(180deg);*/
     cursor: pointer;
 }
 
