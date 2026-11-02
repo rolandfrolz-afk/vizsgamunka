@@ -35,7 +35,7 @@ nav a:hover {color: var(--yellowTxt);}
 
 
 nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
-#nav-links li:hover {transform: scale(1.08);}
+
 
 
 /* Responsive Design */
