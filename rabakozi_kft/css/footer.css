@@ -47,20 +47,29 @@ display: block;
     font-family: 'Manrope', sans-serif;
 }
 
-.opening-hours{
-    
+.opening-hours, .opening-hours-sunday {
+    width: 100px;
     text-align: right;
 }
 
-.opening-day{
+.opening-day, .opening-day-sunday{
     text-align: left;
+    width: 100px;
 }
+.opening-day-sunday, .opening-hours-sunday{
+    color: var(--grayTxt)
+}
+.opening-hours {
+    
+    color: var(--yellowTxt)
+}
+
 
 .contact-hours-divider{
     margin: 0 auto;
     display: block;
     width: 2px; 
-    height: 50px;
+    height: 30px;
     background-color: var(--grayDivider);
 }
 .row {
@@ -77,6 +86,21 @@ display: block;
     margin-top: 1rem;
     margin-bottom: .5rem;
     color:rgb(145, 142, 142)
+}
+.card-title-divider{
+    /*display: block;
+    width: 30%; 
+    height: 2px;
+    border-radius: 10px;
+    background-color: var(--yellowTxt);  
+    margin-bottom: 1rem;*/
+    content: "";
+    display: block;
+    width: 55px;
+    height: 4px;
+    margin: 1px 2rem 2rem 0;
+    border-radius: 4px;
+    background-color: var(--yellowTxt);
 }
 
 address{
@@ -130,6 +154,7 @@ footer iframe{
     
     font-size: 28px; 
     margin-top:1rem;
+    margin-bottom: .7rem;
 }
 
 .contact-card:hover{
