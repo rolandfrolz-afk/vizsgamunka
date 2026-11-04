@@ -4,13 +4,14 @@ footer{
     width: 100%;
     height: 100%;
     padding: 1rem;
-    margin-bottom: 3rem;
+    
 }
 
 footer h2{
     text-align: center   ;
-    font-size: 40px;
-    margin-bottom: 2rem;
+    font-size: 44px;
+    margin-bottom: 0;
+    font-weight: 900;
 }
 
 .contact-card {
@@ -79,14 +80,7 @@ display: block;
   align-items: center;
 }
 
-.contact-card-title{
-    font-size: 18px;
-    font-family: 'Manrope', sans-serif;
-    font-weight: 600;
-    margin-top: 1rem;
-    margin-bottom: .5rem;
-    color:rgb(145, 142, 142)
-}
+
 .card-title-divider{
     /*display: block;
     width: 30%; 
@@ -94,39 +88,29 @@ display: block;
     border-radius: 10px;
     background-color: var(--yellowTxt);  
     margin-bottom: 1rem;*/
-    content: "";
     display: block;
+    margin: auto;
+    margin-bottom: 2rem;
+    margin-top: .4em;
     width: 55px;
     height: 4px;
-    margin: 1px 2rem 2rem 0;
     border-radius: 4px;
     background-color: var(--yellowTxt);
+    content: "";
 }
 
 address{
-
-
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 10rem;
-    width: 75%;
-    margin: auto;
+    display: flex; flex-flow: row wrap;
+    gap: 1.5rem;
+    
+    margin-top: 5rem; 
     font-style: normal;
-    text-align: left;
-    /*
-    display: flex;
-    gap: 1rem;
-
-
-    width: 90%; margin: auto;
-    font-style: normal;
-    justify-content:space-evenly;
-    text-align: left;*/
+    justify-content:center;
+    align-items: center;
 }
 
 address h3{
-    text-align: left; 
-    font-size: 30px;
+    text-align: center;    
 }
 
 
@@ -136,32 +120,47 @@ footer iframe{
     margin: auto;
 }
 
+address p{
+    font-size: 18px;
+}
+
 .contact-card{
     
-    background-color: var(--aboutInfoCard);
-    min-height: 250px;
-    min-width: 300px;
+    background-color: var(--cardBg);
+    height: 450px;
+    width: 350px;
     padding: 2rem;
     border-radius: 10px;
     outline: 1px solid rgb(61, 60, 60);
-    
     margin-bottom: 3rem;
-
     box-shadow: 0px 0px 10px 0px #181717;
+    flex-shrink: 0;
 }
-.contact-card h3{
- 
-    
-    font-size: 28px; 
-    margin-top:1rem;
-    margin-bottom: .7rem;
-}
-
 .contact-card:hover{
     transform: scale(1.04);
     transition: all; transition-duration: .5s; transition-delay: .1s;
     cursor:default;
 }
+
+.contact-card.contact-card-middle{
+    width: 400px;
+    height: 500px;
+
+}
+.contact-card h3{
+    font-size: 35px; 
+    margin-top:1rem;
+    margin-bottom: .7rem;
+    font-weight: 700;
+}
+
+.contact-info{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.contact-info img{width: 25px;}
+
 
 #footer .footer-icon {
     display: flex;
@@ -198,4 +197,41 @@ footer iframe{
     color: var(--yellowTxt);
     font-size: 14px;
     line-height: 1.1;
+}
+
+
+@media (min-width: 1041px) and (max-width: 1188px)
+{
+    .contact-card h3{font-size: 30px;}
+    .contact-card p{font-size: 16px;}
+    .contact-card {width: 300px; height: 400px; padding: 1.5rem;}
+    .contact-card.contact-card-middle{width: 350px; height: 450px;}
+    address{margin-top: 3rem;}
+}
+
+@media (min-width: 969px) and (max-width: 1040px){
+    .contact-card h3{font-size: 28px;}
+    .contact-card p{font-size: 16px;}
+    .contact-card {width: 280px; height: 350px; padding: 1.5rem;}
+    .contact-card.contact-card-middle{width: 320px; height: 400px;}
+    address{margin-top: 2rem;}
+}
+
+@media (min-width: 401px) and (max-width: 968px){
+    address{width: 50%; margin: 2rem auto 0 auto;}
+    .contact-card{width: 360px; margin-bottom: 2rem;}
+    .contact-card.contact-card-middle{width: 360px;}
+    .contact-card h3{font-size: 35px;}
+    .contact-card p{font-size: 18px;}
+}
+@media(max-width: 400px){
+    address{width: 100%; margin: 2rem auto 0 auto;}  
+    .contact-card{width: 300px; height: 350px; margin-bottom: 2rem;}  
+    .contact-card.contact-card-middle{width: 300px; height: 350px;}
+    .contact-card h3{font-size: 30px;}
+    .contact-card p{font-size: 16px;}
+}
+
+@media(max-width: 672px){
+    footer iframe{width: 100%;}
 }
