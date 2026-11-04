@@ -15,7 +15,7 @@
     justify-content: center; align-items: center;
     gap: 3rem;
 }
-.about-text{} 
+
 
 .about-text h3{
     font-size: 28px; text-align: left; margin: 2rem 0 .5rem 0;
@@ -115,10 +115,10 @@
     .about-text h2, .about-text h3, .about-text p{text-align: center !important;}
     .about-text .yellow-divider-about{margin: auto;}
 
-    .about-info{gap: 1rem;}
-    .about-info > div{width: 170px; height: 100px;}
+    .about-info{width:100% ;gap: 1rem;}
+    .about-info > div{width: 45%; height: 100px;}
     .about-info > div h3{font-size: 28px;}
-    .about-info > div p{font-size: 16px; bottom: 20px;}
+    .about-info > div p{font-size: 16px; bottom: 10px;}
 
     #about-btn{flex-flow: column; gap: .5rem; margin: auto;}
 }
@@ -127,8 +127,8 @@
     .about-text h2, .about-text h3, .about-text p{text-align: center !important;}
     .about-text .yellow-divider-about{margin: auto;}
 
-    .about-info{gap: 1rem;}
-    .about-info > div{width: 150px; height: 105px;}
+    .about-info{width: 100%; gap: 1rem;}
+    .about-info > div{width: 45%; height: 120px;}
     .about-info > div h3{font-size: 28px;}
     .about-info > div p:not(#about-google-rating-paragraph){font-size: 16px; bottom: 15px;}
     .about-info > div p{font-size: 16px; bottom: 5px;}
