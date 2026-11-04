@@ -5,7 +5,7 @@
 /*COLOR VARIABLES*/
 :root{
     --bodyBg: #181717;
-    --footerBg: #252525;
+    --footerBg: #252525; /*#1b1b1b;*/
     --cardBg: rgb(39, 38, 38);
     --secondaryBodyBg: #222121;
     --secondaryCardBg: rgb(39, 38, 38);
@@ -23,6 +23,7 @@
     --borderColor: rgb(50, 49, 49);
     --labelBorderColor: #513711;
     --labelBg: #2b2110;
+    --grayDivider: rgb(94, 94, 94);
 
     --mainTxt: #f5f5f5;
     --secondaryTxt: rgb(180, 180, 180);
@@ -89,6 +90,7 @@ h1{text-align: center; font-size: 50px; font-weight: 900; margin-bottom: 10rem;}
 
 .yellow-divider{
     display: block; 
+    margin: 1rem auto;
     margin: 1rem auto;
     height: 5px; width: 50px; 
     background-color: var(--yellowTxt); border-radius: 10px;
