@@ -91,6 +91,9 @@
     background-color: var(--yellowTxt); border-radius: 10px;
 }
 
+
+
+
 /*MEDIA QUERIES*/
 
 @media(min-width: 911px) and (max-width: 1080px){

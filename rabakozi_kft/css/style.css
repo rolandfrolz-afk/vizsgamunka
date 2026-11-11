@@ -11,6 +11,19 @@
     --secondaryCardBg: rgb(39, 38, 38);
     --iconBg: #2b2110;
 
+    --openTxt:#7FDDAA;
+    --openBorder:#2E5A44;
+    --openBackground:#1D3228;
+    --openDot:#3DBE7A;
+    --openPulsingRing:rgba(61,190,122,.45);
+
+    --closedTxt:#FF8F89;
+    --closedBorder:#6A3330;
+    --closedBackground:#3A2321;
+    --closedDot:#E5534B;
+    --closedPulsingRing:rgba(229, 83, 75, .45);
+
+
     --buttonBg: rgb(53, 53, 53);
     --buttonHoverBg: rgb(85, 85, 85);
     --secondaryButtonBg: rgb(49, 49, 49);
