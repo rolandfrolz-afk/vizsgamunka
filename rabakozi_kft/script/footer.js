@@ -45,7 +45,7 @@ function isOpenFunction(time,day){      //mindig megnézi, hogy az idő benne va
     
 }
 
-function update(currentTime,day) {
+function update(currentTime,day) {                  //frissíti a nyitva/zárva állapotot
     let available=isOpenFunction(currentTime,day)
     openToggle.classList.toggle("available",available)
     openToggle.classList.toggle("unavalible",!available)
@@ -56,7 +56,7 @@ function update(currentTime,day) {
 }
 
 update(currentTime,day)
-setInterval(() => {
+setInterval(() => {                 //frissíti az időt minden percben
     minute=date.getMinutes() //aktuális perc
     hour=date.getHours()*60 //aktuális óra *60 -> aktuális óra átváltva percbe
     currentTime=minute+hour //jelenlegi idő percben

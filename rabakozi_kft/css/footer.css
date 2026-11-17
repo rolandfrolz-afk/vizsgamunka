@@ -200,8 +200,6 @@ address p{
 
 
 
-
-
 /*elérhető beállítások*/
 
 #open-wrapper{
@@ -212,14 +210,14 @@ address p{
 }
 
 .available{
-    /*szín állítás*/
+    
     color: var(--openTxt);
     background-color: var(--openBackground);
     border-color: var(--openBorder);    
 }
 
 .unavalible{
-    /*szín állítás*/
+    
     color: var(--closedTxt);
     background-color: var(--closedBackground);
     border-color: var(--closedBorder);
@@ -227,12 +225,12 @@ address p{
 
 .dot-available{
     --pulse: 61, 190, 122;
-    background-color: var(--openDot);  /* alapból a nyitva zöld */
+    background-color: var(--openDot);  
 }
 
 .dot-unavailable{
     --pulse: 229, 83, 75;
-    background-color: var(--closedDot);  /* alapból a nyitva zöld */
+    background-color: var(--closedDot);  
     
 }
 
@@ -274,37 +272,37 @@ address p{
 
 
 .dot-available{
-    animation: openPulse 2s ease-out infinite;
+    animation: openPulse 2s ease-out infinite;  /*függvény hívás*/
 }
 .dot-available::after{
     animation: openPulse 2s ease-out infinite;
-    border-color: var(--openPulsingRing);
+    border-color: var(--openPulsingRing); /*függvény hívás*/
 }
 
 .dot-unavailable{
-    animation: closedPulse 2s ease-out infinite;
+    animation: closedPulse 2s ease-out infinite; /*függvény hívás*/
 }
 .dot-unavailable::after{
     animation: closedPulse 2s ease-out infinite;
-    border-color: var(--closedPulsingRing);
+    border-color: var(--closedPulsingRing); /*függvény hívás*/
 }
 
 @keyframes openPulse {
-  0%   { transform: scale(.7); opacity: 1; }
+  0%   { transform: scale(.7); opacity: 1; }        /*transzformációs függvény ami a mozgást szabályozza*/
   100% { transform: scale(1.8); opacity: 0; }
 }
 
 @keyframes openPulse {
-  0%   { box-shadow: 0 0 0 0   var(--openPulsingRing); }
+  0%   { box-shadow: 0 0 0 0   var(--openPulsingRing); }        /*transzformációs függvény ami beállítja a színt*/
   100% { box-shadow: 0 0 0 8px rgba(61, 190, 122, 0); }
 }
 
 @keyframes closedPulse {
-  0%   { transform: scale(.7); opacity: 1; }
+  0%   { transform: scale(.7); opacity: 1; }        /*transzformációs függvény ami a mozgást szabályozza*/
   100% { transform: scale(1.8); opacity: 0; }
 }
 @keyframes closedPulse {
-  0%   { box-shadow: 0 0 0 0   var(--closedPulsingRing); }
+  0%   { box-shadow: 0 0 0 0   var(--closedPulsingRing); }      /*transzformációs függvény ami beállítja a színt*/
   100% { box-shadow: 0 0 0 8px rgba(229, 83, 75, 0); }
 }
 
