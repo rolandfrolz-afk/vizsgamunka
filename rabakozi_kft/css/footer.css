@@ -126,14 +126,14 @@ address p{
 
 .contact-card{
     
-    background-color: var(--cardBg);
+    background-color: var(--footerCardBg);
     height: 450px;
     width: 350px;
     padding: 2rem;
     border-radius: 10px;
-    outline: 1px solid rgb(61, 60, 60);
+    outline: 1px solid var(--borderColor);
     margin-bottom: 3rem;
-    box-shadow: 0px 0px 10px 0px #181717;
+    box-shadow: 0px 0px 10px 0px var(--footerCardShadow);
     flex-shrink: 0;
 }
 .contact-card:hover{
@@ -190,10 +190,10 @@ address p{
 .footer-label{
     display: block; width: fit-content;
     padding: 6px 12px; margin: 1.5rem auto; 
-    border: 1px solid #513711;
+    border: 1px solid var(--labelBorderColor);
     border-radius: 999px;
-    background-color: #2b2110;
-    color: var(--yellowTxt);
+    background-color: var(--labelBg);
+    color: var(--labelTxt);
     font-size: 14px;
     line-height: 1.1;
 }

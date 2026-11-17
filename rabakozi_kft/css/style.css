@@ -5,11 +5,15 @@
 /*COLOR VARIABLES*/
 :root{
     --bodyBg: #181717;
-    --footerBg: #1b1b1b;
     --cardBg: rgb(39, 38, 38);
     --secondaryBodyBg: #222121;
     --secondaryCardBg: rgb(39, 38, 38);
     --iconBg: #2b2110;
+    
+    
+    --footerBg: #1b1b1b;
+    --footerCardBg: rgb(39, 38, 38);
+    --footerCardShadow: #181717;
 
     --openTxt:#7FDDAA;
     --openBorder:#2E5A44;
@@ -53,15 +57,32 @@
 
     --bodyBg: #FAF8F3;
     --secondaryBodyBg: #F3EFE5;
-    --footerBg: white;
     --cardBg: white;
     --secondaryCardBg: #fffcf5;
     --iconBg: #FFF1CC;
     
+    
+    --footerBg: white;
+    --footerCardBg: #fffdfa;
+    --footerCardShadow: #fffced;
+
     --navBg: #fcf5e8eb;
     --hamburgerBg: white;
     --menuLinkBorder: #cdc7bb; --menuLinkBorderHover: #111111;
     --menuLinkTxt: #3D3D3D;
+
+    --openTxt:#14693A;
+    --openBorder:#BFE3CE;
+    --openBackground:#E8F6EE;
+    --openDot:#1E9D57;
+    --openPulsingRing:rgba(61,190,122,.45);
+
+    --closedTxt:#A12B25;
+    --closedBorder:#F3C4C0;
+    --closedBackground:#FDECEA;
+    --closedDot:#D6453D;
+    --closedPulsingRing:rgba(229, 83, 75, .45);
+
 
     --buttonBg: #f2b41813;
     --buttonHoverBg: #e5a30a1f;
