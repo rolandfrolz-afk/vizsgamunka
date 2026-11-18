@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="./css/feedback.css" type="text/css">
     <link rel="stylesheet" href="./css/services.css" type="text/css">
     <link rel="stylesheet" href="./css/footer.css" type="text/css">
+    <link rel="stylesheet" href="./css/dialog.css" type="text/css">
     <title>Rábaközi Gumiszerviz</title>
     
 </head>
@@ -50,6 +51,33 @@
     <main>
         <h1>Rábaközi Gumiszerviz</h1>
         
+
+        <dialog id="discount-dialog">
+            <button class="discount-exit-btn">
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="discount-badge">
+                <img src="./pics/discount-badge.svg" alt="Akció ikon">
+            </div>
+
+            <h2>AKCIÓ</h2>
+            <h3 class="discount-quantity">-20%</h3>
+            <h4 class="discount-title">Szezonváltó gumicsere</h4>
+            <p class="discount-desc">Az akció rövid leírása itt jelenik meg.</p>
+
+            <span class="discount-divider"></span>
+
+            <div class="discount-time-wrapper">
+                <img src="./pics/yellow-time-icon.svg" alt="Naptár ikon">
+                <p>Érvényes 2026. december 31-ig</p>
+            </div>
+
+            <a href="#booking"><img src="./pics/calendar-icon.svg" alt="Naptár ikon"> Időpontfoglalás</a>
+            <button class="later-btn">Később</button>
+        </dialog>
+
         <div class="jump" id="about-jump"></div>
         <section id="about">
             <div id="about-wrapper">
@@ -282,5 +310,6 @@
 <script src="./script/footer.js"></script>
 <script src="./script/nav.js"></script>
 <script src="./script/about.js"></script>
+<script src="./script/discount.js"></script>
 </body>
 </html>
