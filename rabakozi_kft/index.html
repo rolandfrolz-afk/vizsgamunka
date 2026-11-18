@@ -29,9 +29,9 @@
 
             <li id="hamburger-nav-logo-item"><a id="hamburger-nav-logo" href="#"><img src="./pics/logo.svg" alt=""></a></li>
             <li class="hamburger-nav-elements first-li"><a href="#about-jump">Rólunk</a></li><!-- A logo legyen amire rákattintva a főoldalra jutunk -->
-            <li class="hamburger-nav-elements"><a href="#services">Szolgáltatások</a></li>
-            <li class="hamburger-nav-elements"><a href="#booking">Időpont foglalás</a></li>
-            <li class="hamburger-nav-elements last-li"><a href="#footer">Kapcsolat</a></li>
+            <li class="hamburger-nav-elements"><a href="#services-jump">Szolgáltatások</a></li>
+            <li class="hamburger-nav-elements"><a href="#booking-jump">Időpont foglalás</a></li>
+            <li class="hamburger-nav-elements last-li"><a href="#footer-jump">Kapcsolat</a></li>
             <button id="themeButton"><img src="./pics/lightmode-icon.svg" alt="Világos és sötét mód"></button>
 
         </ul>
@@ -46,7 +46,7 @@
         
         <div class="pattern"></div> <!-- CSS a nav css-ben -->
     </nav>
-
+    
     <main>
         <h1>Rábaközi Gumiszerviz</h1>
         
@@ -65,23 +65,23 @@
                 </article>
                 
                 <article class="about-info">
-                    <div>
+                    <a>
                         <h3>20+</h3>
                         <p>év tapasztalat</p>
-                    </div>
-                    <div>
+                    </a>
+                    <a href="#feedbacks-jump">
                         <!--FELTÖLTVE INNEN: about.js -->
                         <h3 id="about-google-rating"></h3>
                         <p id="about-google-rating-paragraph"><span id="about-google-rating-count"></span><span class="dot-divider">&middot;</span><span class="about-google-rating-label">Google értékelés</span></p>
-                    </div>
-                    <div>
+                    </a>
+                    <a href="#services-jump">
                         <h3>4</h3>
                         <p>Fő szolgáltatás</p>
-                    </div>
-                    <div>
+                    </a>
+                    <a href="#footer-jump">
                         <h3>H–Sz</h3>
                         <p>nyitva tartunk</p>
-                    </div>
+                    </a>
                     
                 </article>
 
@@ -91,6 +91,7 @@
         </section>
         
         <!-- Szolgáltatások section -->
+         <div class="jump" id="services-jump"></div>
         <section id="services">
             <div class="services-container">
                 <div class="services-heading">
@@ -126,6 +127,7 @@
             </div>
         </section>
         
+        <div class="jump" id="feedbacks-jump"></div>
         <section id="feedbacks">
             <h2>Vélemények</h2>
             <span class="yellow-divider"></span>
@@ -163,6 +165,7 @@
         
     </main>
     
+    <div class="jump" id="footer-jump"></div>
     <footer id="footer">
         <h2>Kapcsolat</h2>
         <span class="yellow-divider"></span>
