@@ -26,11 +26,17 @@ az, hogy az attribute-tól függően meg van jelenítve vagy sem
 
 
 dialog:not([open]) {
-  display: none;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
 }
 
 dialog[open] {
-  display: block; 
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+
+  transition: opacity 0.3s ease-in-out;
 }
 
 #discount-dialog h2{
