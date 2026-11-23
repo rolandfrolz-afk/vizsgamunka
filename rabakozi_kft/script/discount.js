@@ -11,6 +11,9 @@ function exitDiscountDialog()
 discountExitBtn.addEventListener("click", ()=>{exitDiscountDialog()})
 laterBtn.addEventListener("click", exitDiscountDialog)
 
+
+
+
 //OLDAL BETÖLT ---> 2mp ELTELIK---> DIALOG MEGJELENIK
 setTimeout(() => {
     showDiscountDialog()

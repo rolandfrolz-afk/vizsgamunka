@@ -16,23 +16,21 @@ dialog{
     border: 1px solid var(--borderColor);
 
     text-align: center;
+
+    transition: all; transition-delay: .1s; transition-duration: .2s;
 }
 /*all:unset letöröl minden alapbeállítást ezért itt újra van írva
 az, hogy az attribute-tól függően meg van jelenítve vagy sem
 */
+
+
+
 dialog:not([open]) {
-  
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
+  display: none;
 }
 
 dialog[open] {
-  
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
-  transition: opacity .5s ease-in-out;
+  display: block; 
 }
 
 #discount-dialog h2{
@@ -155,4 +153,10 @@ dialog a:hover{
     position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
     width: 60px; height: 60px;
     
+}
+
+
+@media (max-width: 500px){
+    dialog{width: 290px;}
+    .discount-quantity{font-size: 60px;}
 }

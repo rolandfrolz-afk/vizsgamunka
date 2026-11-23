@@ -32,7 +32,7 @@
 }
 
 #services h2 {
-   font-size: 44px;
+    font-size: 44px;
     text-align: center;
     margin-bottom: .5rem;
     font-weight: 800;
@@ -110,7 +110,7 @@
     }
 
     #services h2 {
-        font-size: 24px;
+        font-size: 32px;
     }
 
     #services .services-grid {
