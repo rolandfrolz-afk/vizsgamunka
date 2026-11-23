@@ -123,6 +123,21 @@
     background-color: var(--grayDivider);
 }
 
+/*FEEDBACK ERROR*/
+.feedback-error{
+    padding: 1rem;
+    background-color: var(--errorBg);
+    border: 1px solid var(--errorBorder);
+    border-radius: 8px;
+}
+.feedback-error p:nth-of-type(1){
+    font-weight: 700;
+}
+.feedback-error p:nth-of-type(2){
+    color: var(--secondaryTxt);
+}
+
+
 /*CSAK KETTESÉVEL TÖRDELŐDJÖN*/
 @media(min-width: 1114px) and (max-width: 1480px){#feedback-wrapper{padding: 0 15%;}}
 

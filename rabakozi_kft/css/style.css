@@ -52,6 +52,9 @@
 
     --scrollBar: #F5B700;
     --scrollBarBg: rgb(39, 38, 38);
+
+    --errorBg: rgba(229, 83, 75, .08);
+    --errorBorder: rgba(229, 83, 75, .3);
 }
 [data-theme="light"]{
 
