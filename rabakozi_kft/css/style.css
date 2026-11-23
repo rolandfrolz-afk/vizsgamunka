@@ -31,6 +31,8 @@
     --buttonBg: rgb(53, 53, 53);
     --buttonHoverBg: rgb(85, 85, 85);
     --secondaryButtonBg: rgb(49, 49, 49);
+    --upButtonBg:rgb(58, 57, 57);
+    --upButtonArrow: #F5B700;
 
     --navBg: rgba(32, 32, 32, 0.973);
     --hamburgerBg: #262626;
@@ -49,6 +51,7 @@
     --grayHoverBg: rgb(50, 49, 49);
     --yellowTxt: #F5B700;
     --labelTxt: #F5B700;
+    
 
     --scrollBar: #F5B700;
     --scrollBarBg: rgb(39, 38, 38);
@@ -90,6 +93,8 @@
     --buttonBg: #f2b41813;
     --buttonHoverBg: #e5a30a1f;
     --secondaryButtonBg: #ede3cb;
+    --upButtonBg:#f5e5bf;
+    --upButtonArrow: #e9b831;
 
     --borderColor: #a56b002e;
     --labelBorderColor: #F2DB9B;
