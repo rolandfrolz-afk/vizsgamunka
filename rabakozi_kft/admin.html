@@ -10,73 +10,84 @@
     
     <nav>
 
-        <section id="nav-logo">
+        <article id="nav-logo">
 
             <img src="./pics/logo.svg" alt="">
             
-        </section>
+        </article>
 
         <ul>
-            <li>Időpontfoglalás</li>
-            <li>Reklám szerkesztés</li>
+            <li id="main_menu-link" class="activeLink">Főoldal</li>
+            <li id="booking-link">Időpontfoglalás</li>
+            <li id="popup-link">Reklám szerkesztés</li>
         </ul>
 
     </nav>
 
     <main>
-        <h2 id="modifier-title">Felugró reklám szerkesztése</h2>
+        <section id="main_menu-section">
+            <h2>Üdvözöljük az admin felületen</h2>
+        </section>
+
+        <section id="booking-section">
+            <h2>Időpontfoglalások</h2>
+        </section>
         
-        <div id="popup-preview-wrapper">
+        <section id="popup-section">
+
             
-            <form action="#" id="modifier-form">
-                <label for="discount-quantity">Kedvezmény értéke</label>
-                <input type="text" id="discount-quantity" placeholder="Pl.: -20%">
+            <h2 id="modifier-title">Felugró reklám szerkesztése</h2>
+            
+            <div id="popup-preview-wrapper">
                 
-                <label for="discount-title">Cím</label>
-                <input type="text" id="discount-title" placeholder="Pl.: Szezonváltó gumicsere">
-                
-                <label for="discount-desc">Kedvezmény leírása</label>
-                <input type="text" id="discount-desc" placeholder="Rövid leírás">
-
-                <label for="discount-time">Érvényes eddig</label>
-                <input type="text" id="discount-time" placeholder="Pl.: 2026.12.31.">
-            </form>
-
-
-            <section id="live-preview">
-
-                <div id="discount-dialog">
-                    <button class="discount-exit-btn">
-                        <span></span>
-                        <span></span>
-                    </button>
-
-                    <div class="discount-badge">
-                        <img src="./pics/discount-badge.svg" alt="Akció ikon">
+                <form action="#" id="modifier-form">
+                    <label for="discount-quantity">Kedvezmény értéke</label>
+                    <input type="text" id="discount-quantity" placeholder="Pl.: -20%">
+                    
+                    <label for="discount-title">Cím</label>
+                    <input type="text" id="discount-title" placeholder="Pl.: Szezonváltó gumicsere">
+                    
+                    <label for="discount-desc">Kedvezmény leírása</label>
+                    <input type="text" id="discount-desc" placeholder="Rövid leírás">
+    
+                    <label for="discount-time">Érvényes eddig</label>
+                    <input type="text" id="discount-time" placeholder="Pl.: 2026.12.31.">
+                </form>
+    
+    
+                <article id="live-preview">
+                    <h2>Élő nézet:</h2>
+                    <div id="discount-dialog">
+                        <button class="discount-exit-btn">
+                            <span></span>
+                            <span></span>
+                        </button>
+    
+                        <div class="discount-badge">
+                            <img src="./pics/discount-badge.svg" alt="Akció ikon">
+                        </div>
+    
+                        <h2>AKCIÓ</h2>
+                        <h3 class="discount-quantity">-20%</h3>
+                        <h4 class="discount-title">Szezonváltó gumicsere</h4>
+                        <p class="discount-desc">Az akció rövid leírása itt jelenik meg.</p>
+    
+                        <span class="discount-divider"></span>
+    
+                        <div class="discount-time-wrapper">
+                            <img src="./pics/yellow-time-icon.svg" alt="Naptár ikon">
+                            <p>Érvényes <span class="discount-time">2026. december 31</span>-ig</p>
+                        </div>
+    
+                        <a><img src="./pics/calendar-icon.svg" alt="Naptár ikon"> Időpontfoglalás</a>
+                        <button class="later-btn">Később</button>
                     </div>
+    
+                </article>
+    
+            </div>
 
-                    <h2>AKCIÓ</h2>
-                    <h3 class="discount-quantity">-20%</h3>
-                    <h4 class="discount-title">Szezonváltó gumicsere</h4>
-                    <p class="discount-desc">Az akció rövid leírása itt jelenik meg.</p>
-
-                    <span class="discount-divider"></span>
-
-                    <div class="discount-time-wrapper">
-                        <img src="./pics/yellow-time-icon.svg" alt="Naptár ikon">
-                        <p>Érvényes <span class="discount-time">2026. december 31</span>-ig</p>
-                    </div>
-
-                    <a href="#booking"><img src="./pics/calendar-icon.svg" alt="Naptár ikon"> Időpontfoglalás</a>
-                    <button class="later-btn">Később</button>
-                </div>
-
-            </section>
-
-        </div>
-
-
-
+        </section>
     </main>
 
 

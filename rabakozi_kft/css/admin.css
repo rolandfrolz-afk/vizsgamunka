@@ -26,9 +26,18 @@ nav ul{
     align-items: center;
 }
 
-nav ul li{
+nav ul li{padding: 1rem;}
 
+nav ul li:hover{
+    cursor: pointer;
 }
+.activeLink{
+    
+    background-color: #513711;
+    border-radius: 8px;
+    color: #F5B700;
+}
+
 
 nav img{
     width: 150px; height: 150px; 
@@ -74,12 +83,18 @@ main{
     border-radius: 8px;
 }
 
+
+
+
 #live-preview{
     background-color: black;
     border-radius: 8px;
-    padding: 3rem;
+    padding: 1.5rem 3rem 1.5rem 3rem;
 }
-
+#live-preview h2{
+    margin-top: 0;
+    color: white;
+}
 
 
 #discount-dialog{
