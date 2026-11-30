@@ -3,8 +3,8 @@
 
 GitHub: tomika14
 
-My part: Front
+My part: I build the database and displaying the backend in the frontend
 
-My tables: the tables from our concept that I own.
+My tables: Footer
 
-My screens: the screens I build.
+My screens: The footer
