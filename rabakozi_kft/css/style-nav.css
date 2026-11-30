@@ -84,7 +84,8 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 #hamburger-menu li a:not(#hamburger-nav-logo):hover, #hamburger-menu li a:not(#hamburger-nav-logo):active { transform: translateX(20px); padding-left: 2rem;}
 
 /*SÁRGA VONAL A SZÖVEG ELÖTT*/
-#hamburger-menu a:not(#hamburger-nav-logo):hover::before, #hamburger-menu a:not(#hamburger-nav-logo):active::before{
+#hamburger-menu li a:not(#hamburger-nav-logo):hover::before,
+#hamburger-menu li a:not(#hamburger-nav-logo):active::before{
     content: "";
     display: block;
     position: absolute; left: 0; top: 50%; transform: translateY(-50%);
@@ -92,10 +93,11 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
     margin-right: 0px;
 
     background-color: var(--yellowTxt);
-    transition: all; transition-delay: 1.s; transition-duration: .3s;
+    transition: all; transition-delay: .1s; transition-duration: .3s;
     
 }
-#hamburger-menu a:not(#hamburger-nav-logo):hover::before, #hamburger-menu a:not(#hamburger-nav-logo):active::before{width: 20px; margin-right: 10px;}
+#hamburger-menu li a:not(#hamburger-nav-logo):hover::before,
+#hamburger-menu li a:not(#hamburger-nav-logo):active::before{width: 20px; margin-right: 10px;}
 
 
 
@@ -117,6 +119,52 @@ nav li {transition: all; transition-delay: 1.s; transition-duration: .3s;}
 
 .last-li{margin-bottom: 50vh !important;}
 .first-li{margin-top: 7.5rem;} /*used in media queries*/
+
+/*Sign up és Sign in*/
+
+#signin-signup-wrapper{
+    position: absolute;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    
+}
+
+#signin-btn{
+    display: flex;
+    gap: .5rem;
+    align-items: center;
+    padding: 1rem;
+    border-radius: 10px;
+    border: solid var(--borderColor) 1px;
+    background-color: var(--secondaryButtonBg);
+    color: var(--mainTxt);
+    font-weight: 700;
+    font-size: 18px;
+    margin: auto;
+    cursor: pointer;
+    transition: background-color .3s, border-color .3s;
+}
+
+#signin-btn:hover{
+    background-color: var(--buttonHoverBg);
+    border-color: var(--menuLinkBorderHover);
+}
+
+#signin-btn img{
+    transition: all; transition-delay: .1s; transition-duration: .3s;
+}
+#signin-btn:hover img{
+    transform: translateX(4px);
+    
+
+}
+
+#signup-btn{
+    all: unset;
+    color: var(--labelTxt);
+}
 
 /*LIGTHMODE/DARKMODE GOMB*/
 /*-------------------*/
