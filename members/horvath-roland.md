@@ -7,3 +7,5 @@ My part: I build the admin site, which can be visited by developers and staff me
 My tables: booking
 
 My screens: the admin page
+
+https://username.github.io/vizsgaremek/pages/horvath-roland.html
