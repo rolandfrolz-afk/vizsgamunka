@@ -1,1 +1,7 @@
-
+[
+  { "id": 1, "user_car_id": 1, "date": "2026-12-15:11:00", "status": "confirmed"},
+  { "id": 2, "user_car_id": 2, "date": "2026-12-15:15:00", "status": "pending"},
+  { "id": 3, "user_car_id": 1, "date": "2026-12-20:09:00", "status": "cancelled"},
+  { "id": 4, "user_car_id": 3, "date": "2026-12-18:10:00", "status": "confirmed"}
+  
+]
