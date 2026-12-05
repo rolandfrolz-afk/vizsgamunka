@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Car</title> <!-- CHANGE 1: the name of your screen -->
+</head>
+<body>
+  <h1>Car</h1> <!-- CHANGE 1: here too -->
+
+  <table>
+    <thead>
+      <tr> <!-- CHANGE 3: one th per column you show -->
+        <th>Autó ID</th>
+        <th>Márka</th>
+        <th>Modell</th>
+        <th>Év</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <script>
+    const address = "../data/car.json"; // CHANGE 2: your file
+
+    async function load() {
+      const response = await fetch(address);
+      const list = await response.json();
+      const tbody = document.getElementById("rows");
+
+      for (let i = 0; i < list.length; i++) {
+        const row = document.createElement("tr");
+
+        // CHANGE 4: one block per column, with your keys (nev, ar, perc...)
+        const cell1 = document.createElement("td");
+        cell1.textContent = list[i].id;
+        row.appendChild(cell1);
+
+        const cell2 = document.createElement("td");
+        cell2.textContent = list[i].brand;
+        row.appendChild(cell2);
+
+        const cell3 = document.createElement("td");
+        cell3.textContent = list[i].model;
+        row.appendChild(cell3);
+
+        const cell4 = document.createElement("td");
+        cell4.textContent = list[i].year;
+        row.appendChild(cell4);
+
+        tbody.appendChild(row);
+      }
+    }
+
+    load();
+  </script>
+</body>
+</html>
