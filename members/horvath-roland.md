@@ -8,4 +8,4 @@ My tables: booking
 
 My screens: the admin page
 
-https://username.github.io/vizsgaremek/pages/horvath-roland.html
+https://rolandfrolz-afk.github.io/vizsgaremek/pages/horvath-roland.html
